@@ -1,0 +1,495 @@
+>battle-gen3ou-24933
+|init|battle
+|title|pokeevo-a-f235625b vs. pokeevo-b-f235625b
+|j|☆pokeevo-a-f235625b
+|j|☆pokeevo-b-f235625b
+|gametype|singles
+|player|p1|pokeevo-a-f235625b|170|
+|player|p2|pokeevo-b-f235625b|102|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Gengar|Gengar, F|324/324
+|switch|p2a: Raikou|Raikou|100/100
+|turn|1
+|
+|move|p2a: Raikou|Crunch|p1a: Gengar
+|-supereffective|p1a: Gengar
+|-damage|p1a: Gengar|99/324
+|move|p1a: Gengar|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|88/100
+|
+|upkeep
+|turn|2
+|
+|move|p2a: Raikou|Crunch|p1a: Gengar
+|-supereffective|p1a: Gengar
+|-damage|p1a: Gengar|0 fnt
+|faint|p1a: Gengar
+|
+|switch|p1a: Dugtrio|Dugtrio, F|212/212
+|
+|upkeep
+|turn|3
+|
+|move|p1a: Dugtrio|Hidden Power|p2a: Raikou
+|-crit|p2a: Raikou
+|-damage|p2a: Raikou|74/100
+|move|p2a: Raikou|Crunch|p1a: Dugtrio
+|-damage|p1a: Dugtrio|93/212
+|
+|upkeep
+|turn|4
+|
+|move|p1a: Dugtrio|Hidden Power|p2a: Raikou
+|-damage|p2a: Raikou|67/100
+|move|p2a: Raikou|Crunch|p1a: Dugtrio
+|-damage|p1a: Dugtrio|0 fnt
+|faint|p1a: Dugtrio
+|
+|switch|p1a: Raikou|Raikou|384/384
+|-ability|p1a: Raikou|Pressure|[silent]
+|
+|upkeep
+|turn|5
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|51/100
+|move|p2a: Raikou|Crunch|p1a: Raikou
+|-damage|p1a: Raikou|290/384
+|
+|upkeep
+|turn|6
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|34/100
+|-status|p2a: Raikou|par
+|move|p2a: Raikou|Crunch|p1a: Raikou
+|-damage|p1a: Raikou|198/384
+|
+|upkeep
+|turn|7
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|17/100 par
+|move|p2a: Raikou|Crunch|p1a: Raikou
+|-damage|p1a: Raikou|111/384
+|
+|upkeep
+|turn|8
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|1/100 par
+|cant|p2a: Raikou|par
+|
+|upkeep
+|turn|9
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Raikou
+|-resisted|p2a: Raikou
+|-damage|p2a: Raikou|0 fnt
+|faint|p2a: Raikou
+|
+|switch|p2a: Dugtrio|Dugtrio, M|100/100
+|
+|upkeep
+|turn|10
+|
+|move|p1a: Raikou|Protect|p1a: Raikou
+|-singleturn|p1a: Raikou|Protect
+|move|p2a: Dugtrio|Slash|p1a: Raikou
+|-activate|p1a: Raikou|Protect
+|
+|upkeep
+|turn|11
+|
+|move|p1a: Raikou|Protect|p1a: Raikou
+|-singleturn|p1a: Raikou|Protect
+|move|p2a: Dugtrio|Slash|p1a: Raikou
+|-activate|p1a: Raikou|Protect
+|
+|upkeep
+|turn|12
+|
+|move|p1a: Raikou|Protect||[still]
+|-fail|p1a: Raikou
+|move|p2a: Dugtrio|Slash|p1a: Raikou
+|-damage|p1a: Raikou|30/384
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Raikou|Protect|p1a: Raikou
+|-singleturn|p1a: Raikou|Protect
+|move|p2a: Dugtrio|Slash|p1a: Raikou
+|-activate|p1a: Raikou|Protect
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Raikou|Protect||[still]
+|-fail|p1a: Raikou
+|move|p2a: Dugtrio|Slash|p1a: Raikou
+|-damage|p1a: Raikou|0 fnt
+|faint|p1a: Raikou
+|
+|switch|p1a: Gyarados|Gyarados, F|394/394
+|-ability|p1a: Gyarados|Intimidate|boost
+|-unboost|p2a: Dugtrio|atk|1
+|
+|upkeep
+|turn|15
+|
+|move|p2a: Dugtrio|Slash|p1a: Gyarados
+|-damage|p1a: Gyarados|343/394
+|move|p1a: Gyarados|Surf|p2a: Dugtrio
+|-supereffective|p2a: Dugtrio
+|-damage|p2a: Dugtrio|9/100
+|
+|-enditem|p2a: Dugtrio|Petaya Berry|[eat]
+|-boost|p2a: Dugtrio|spa|1|[from] item: Petaya Berry
+|upkeep
+|turn|16
+|
+|switch|p2a: Flygon|Flygon, F|100/100
+|move|p1a: Gyarados|Surf|p2a: Flygon
+|-crit|p2a: Flygon
+|-damage|p2a: Flygon|20/100
+|
+|upkeep
+|turn|17
+|
+|move|p2a: Flygon|Sunny Day|p2a: Flygon
+|-weather|SunnyDay
+|move|p1a: Gyarados|Double-Edge|p2a: Flygon
+|-damage|p2a: Flygon|0 fnt
+|-damage|p1a: Gyarados|324/394|[from] Recoil|[of] p2a: Flygon
+|faint|p2a: Flygon
+|
+|switch|p2a: Gengar|Gengar, M|100/100
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|18
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|19
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|20
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|21
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|none
+|upkeep
+|turn|22
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados
+|-resisted|p1a: Gyarados
+|-damage|p1a: Gyarados|292/394
+|-start|p1a: Gyarados|confusion
+|-activate|p1a: Gyarados|confusion
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|-end|p1a: Gyarados|confusion
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados
+|-resisted|p1a: Gyarados
+|-damage|p1a: Gyarados|263/394
+|-start|p1a: Gyarados|confusion
+|-activate|p1a: Gyarados|confusion
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|upkeep
+|turn|25
+|
+|move|p2a: Gengar|Dynamic Punch|p1a: Gyarados|[miss]
+|-miss|p2a: Gengar|p1a: Gyarados
+|-activate|p1a: Gyarados|confusion
+|-damage|p1a: Gyarados|212/394|[from] confusion
+|
+|upkeep
+|turn|26
+|
+|move|p2a: Gengar|Sunny Day|p2a: Gengar
+|-weather|SunnyDay
+|-activate|p1a: Gyarados|confusion
+|-damage|p1a: Gyarados|163/394|[from] confusion
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|27
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|-activate|p1a: Gyarados|confusion
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|28
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|-end|p1a: Gyarados|confusion
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|29
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|30
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|none
+|upkeep
+|turn|31
+|
+|move|p2a: Gengar|Sunny Day|p2a: Gengar
+|-weather|SunnyDay
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|32
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|33
+|
+|move|p2a: Gengar|Sunny Day||[still]
+|-fail|p2a: Gengar
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|34
+|
+|move|p2a: Gengar|Psywave|p1a: Gyarados
+|-damage|p1a: Gyarados|65/394
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|35
+|
+|move|p2a: Gengar|Psywave|p1a: Gyarados
+|-damage|p1a: Gyarados|11/394
+|move|p1a: Gyarados|Earthquake|p2a: Gengar
+|-immune|p2a: Gengar
+|
+|-weather|none
+|upkeep
+|turn|36
+|
+|move|p2a: Gengar|Psywave|p1a: Gyarados
+|-damage|p1a: Gyarados|0 fnt
+|faint|p1a: Gyarados
+|
+|switch|p1a: Registeel|Registeel|302/302
+|
+|upkeep
+|turn|37
+|
+|move|p2a: Gengar|Psywave|p1a: Registeel
+|-damage|p1a: Registeel|189/302
+|move|p1a: Registeel|Rollout|p2a: Gengar
+|-damage|p2a: Gengar|90/100
+|
+|upkeep
+|turn|38
+|
+|move|p2a: Gengar|Psywave|p1a: Registeel
+|-damage|p1a: Registeel|68/302
+|move|p1a: Registeel|Rollout|p2a: Gengar|[from] lockedmove|[miss]
+|-miss|p1a: Registeel|p2a: Gengar
+|
+|upkeep
+|turn|39
+|
+|move|p2a: Gengar|Psywave|p1a: Registeel
+|-damage|p1a: Registeel|0 fnt
+|faint|p1a: Registeel
+|
+|switch|p1a: Charizard|Charizard, M|360/360
+|
+|upkeep
+|turn|40
+|
+|move|p2a: Gengar|Psywave|p1a: Charizard
+|-damage|p1a: Charizard|254/360
+|move|p1a: Charizard|Overheat|p2a: Gengar
+|-damage|p2a: Gengar|21/100
+|-unboost|p1a: Charizard|spa|2
+|
+|-enditem|p2a: Gengar|Salac Berry|[eat]
+|-boost|p2a: Gengar|spe|1|[from] item: Salac Berry
+|upkeep
+|turn|41
+|
+|move|p2a: Gengar|Psywave|p1a: Charizard|[miss]
+|-miss|p2a: Gengar|p1a: Charizard
+|move|p1a: Charizard|Overheat|p2a: Gengar
+|-damage|p2a: Gengar|0 fnt
+|-unboost|p1a: Charizard|spa|2
+|faint|p2a: Gengar
+|
+|switch|p2a: Houndoom|Houndoom, M|100/100
+|
+|upkeep
+|turn|42
+|
+|move|p2a: Houndoom|Beat Up|p1a: Charizard
+|-damage|p1a: Charizard|244/360
+|-damage|p1a: Charizard|235/360
+|-damage|p1a: Charizard|226/360
+|-hitcount|p1a: Charizard|3
+|move|p1a: Charizard|Secret Power|p2a: Houndoom
+|-damage|p2a: Houndoom|73/100
+|-status|p2a: Houndoom|par
+|
+|upkeep
+|turn|43
+|
+|move|p1a: Charizard|Secret Power|p2a: Houndoom
+|-damage|p2a: Houndoom|50/100 par
+|move|p2a: Houndoom|Beat Up|p1a: Charizard
+|-damage|p1a: Charizard|218/360
+|-damage|p1a: Charizard|209/360
+|-hitcount|p1a: Charizard|2
+|
+|upkeep
+|turn|44
+|
+|move|p1a: Charizard|Secret Power|p2a: Houndoom
+|-damage|p2a: Houndoom|24/100 par
+|move|p2a: Houndoom|Beat Up|p1a: Charizard
+|-crit|p1a: Charizard
+|-damage|p1a: Charizard|191/360
+|-damage|p1a: Charizard|182/360
+|-hitcount|p1a: Charizard|2
+|
+|upkeep
+|turn|45
+|
+|move|p1a: Charizard|Secret Power|p2a: Houndoom
+|-damage|p2a: Houndoom|0 fnt
+|faint|p2a: Houndoom
+|
+|switch|p2a: Marowak|Marowak, M|100/100
+|
+|upkeep
+|turn|46
+|
+|move|p1a: Charizard|Overheat|p2a: Marowak
+|-damage|p2a: Marowak|80/100
+|-unboost|p1a: Charizard|spa|2
+|move|p2a: Marowak|Belly Drum|p2a: Marowak
+|-damage|p2a: Marowak|30/100
+|-setboost|p2a: Marowak|atk|6|[from] move: Belly Drum
+|
+|upkeep
+|turn|47
+|
+|move|p1a: Charizard|Overheat|p2a: Marowak
+|-damage|p2a: Marowak|13/100
+|move|p2a: Marowak|Belly Drum||[still]
+|-fail|p2a: Marowak
+|
+|upkeep
+|turn|48
+|
+|move|p1a: Charizard|Overheat|p2a: Marowak
+|-damage|p2a: Marowak|0 fnt
+|faint|p2a: Marowak
+|
+|switch|p2a: Dugtrio|Dugtrio, M|9/100
+|
+|upkeep
+|turn|49
+|
+|move|p2a: Dugtrio|Slash|p1a: Charizard
+|-damage|p1a: Charizard|128/360
+|move|p1a: Charizard|Secret Power|p2a: Dugtrio
+|-damage|p2a: Dugtrio|0 fnt
+|faint|p2a: Dugtrio
+|
+|win|pokeevo-a-f235625b
+|deinit

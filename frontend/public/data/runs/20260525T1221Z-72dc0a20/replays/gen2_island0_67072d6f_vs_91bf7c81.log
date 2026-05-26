@@ -1,0 +1,323 @@
+>battle-gen3ou-25556
+|init|battle
+|title|pokeevo-a-82550eec vs. pokeevo-b-82550eec
+|j|☆pokeevo-a-82550eec
+|j|☆pokeevo-b-82550eec
+|gametype|singles
+|player|p1|pokeevo-a-82550eec|265|
+|player|p2|pokeevo-b-82550eec|265|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Gyarados|Gyarados, M|394/394
+|switch|p2a: Ludicolo|Ludicolo, M|100/100
+|-ability|p1a: Gyarados|Intimidate|boost
+|-unboost|p2a: Ludicolo|atk|1
+|turn|1
+|
+|move|p1a: Gyarados|Hyper Beam|p2a: Ludicolo
+|-damage|p2a: Ludicolo|44/100
+|-mustrecharge|p1a: Gyarados
+|move|p2a: Ludicolo|Razor Leaf|p1a: Gyarados
+|-damage|p1a: Gyarados|329/394
+|
+|upkeep
+|turn|2
+|
+|cant|p1a: Gyarados|recharge
+|move|p2a: Ludicolo|Razor Leaf|p1a: Gyarados
+|-damage|p1a: Gyarados|263/394
+|
+|upkeep
+|turn|3
+|
+|move|p1a: Gyarados|Hyper Beam|p2a: Ludicolo
+|-damage|p2a: Ludicolo|0 fnt
+|-mustrecharge|p1a: Gyarados
+|faint|p2a: Ludicolo
+|
+|switch|p2a: Aerodactyl|Aerodactyl, M|100/100
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Aerodactyl|Rock Tomb|p1a: Gyarados
+|-supereffective|p1a: Gyarados
+|-damage|p1a: Gyarados|89/394
+|-unboost|p1a: Gyarados|spe|1
+|cant|p1a: Gyarados|recharge
+|
+|-enditem|p1a: Gyarados|Liechi Berry|[eat]
+|-boost|p1a: Gyarados|atk|1|[from] item: Liechi Berry
+|upkeep
+|turn|5
+|
+|move|p2a: Aerodactyl|Rock Tomb|p1a: Gyarados
+|-supereffective|p1a: Gyarados
+|-crit|p1a: Gyarados
+|-damage|p1a: Gyarados|0 fnt
+|faint|p1a: Gyarados
+|
+|switch|p1a: Magneton|Magneton|304/304
+|
+|upkeep
+|turn|6
+|
+|move|p2a: Aerodactyl|Fire Blast|p1a: Magneton
+|-supereffective|p1a: Magneton
+|-damage|p1a: Magneton|196/304
+|move|p1a: Magneton|Shock Wave|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|40/100
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Aerodactyl|Fire Blast|p1a: Magneton
+|-supereffective|p1a: Magneton
+|-damage|p1a: Magneton|76/304
+|move|p1a: Magneton|Shock Wave|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|0 fnt
+|faint|p2a: Aerodactyl
+|
+|switch|p2a: Charizard|Charizard, M|100/100
+|
+|upkeep
+|turn|8
+|
+|move|p2a: Charizard|Heat Wave|p1a: Magneton
+|-supereffective|p1a: Magneton
+|-damage|p1a: Magneton|0 fnt
+|faint|p1a: Magneton
+|
+|switch|p1a: Milotic|Milotic, F|332/332
+|
+|upkeep
+|turn|9
+|
+|-singleturn|p2a: Charizard|move: Focus Punch
+|move|p1a: Milotic|Dive||[still]
+|-prepare|p1a: Milotic|Dive
+|move|p2a: Charizard|Focus Punch|p1a: Milotic|[miss]
+|-miss|p2a: Charizard|p1a: Milotic
+|
+|upkeep
+|turn|10
+|
+|-singleturn|p2a: Charizard|move: Focus Punch
+|move|p1a: Milotic|Dive|p2a: Charizard|[from] lockedmove
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|48/100
+|move|p2a: Charizard|Focus Punch||[still]
+|cant|p2a: Charizard|Focus Punch|Focus Punch
+|
+|upkeep
+|turn|11
+|
+|-singleturn|p2a: Charizard|move: Focus Punch
+|move|p1a: Milotic|Dive||[still]
+|-prepare|p1a: Milotic|Dive
+|move|p2a: Charizard|Focus Punch|p1a: Milotic|[miss]
+|-miss|p2a: Charizard|p1a: Milotic
+|
+|upkeep
+|turn|12
+|
+|-singleturn|p2a: Charizard|move: Focus Punch
+|move|p1a: Milotic|Dive|p2a: Charizard|[from] lockedmove
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|
+|switch|p2a: Gyarados|Gyarados, F|100/100
+|-ability|p2a: Gyarados|Intimidate|boost
+|-unboost|p1a: Milotic|atk|1
+|
+|-enditem|p1a: Milotic|White Herb
+|-clearnegativeboost|p1a: Milotic|[silent]
+|upkeep
+|turn|13
+|
+|move|p1a: Milotic|Swift|p2a: Gyarados
+|-damage|p2a: Gyarados|92/100
+|move|p2a: Gyarados|Hyper Beam|p1a: Milotic|[miss]
+|-miss|p2a: Gyarados|p1a: Milotic
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Milotic|Swift|p2a: Gyarados
+|-damage|p2a: Gyarados|83/100
+|move|p2a: Gyarados|Hyper Beam|p1a: Milotic
+|-damage|p1a: Milotic|145/332
+|-mustrecharge|p2a: Gyarados
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Milotic|Swift|p2a: Gyarados
+|-damage|p2a: Gyarados|74/100
+|cant|p2a: Gyarados|recharge
+|
+|upkeep
+|turn|16
+|
+|move|p1a: Milotic|Swift|p2a: Gyarados
+|-damage|p2a: Gyarados|66/100
+|move|p2a: Gyarados|Hyper Beam|p1a: Milotic
+|-damage|p1a: Milotic|0 fnt
+|-mustrecharge|p2a: Gyarados
+|faint|p1a: Milotic
+|
+|switch|p1a: Moltres|Moltres|384/384
+|-ability|p1a: Moltres|Pressure|[silent]
+|
+|upkeep
+|turn|17
+|
+|move|p1a: Moltres|Heat Wave|p2a: Gyarados
+|-resisted|p2a: Gyarados
+|-damage|p2a: Gyarados|44/100
+|cant|p2a: Gyarados|recharge
+|
+|upkeep
+|turn|18
+|
+|move|p1a: Moltres|Heat Wave|p2a: Gyarados
+|-resisted|p2a: Gyarados
+|-damage|p2a: Gyarados|23/100
+|move|p2a: Gyarados|Hyper Beam|p1a: Moltres
+|-damage|p1a: Moltres|225/384
+|-mustrecharge|p2a: Gyarados
+|
+|-enditem|p2a: Gyarados|Liechi Berry|[eat]
+|-boost|p2a: Gyarados|atk|1|[from] item: Liechi Berry
+|upkeep
+|turn|19
+|
+|move|p1a: Moltres|Heat Wave|p2a: Gyarados
+|-resisted|p2a: Gyarados
+|-damage|p2a: Gyarados|2/100
+|cant|p2a: Gyarados|recharge
+|
+|upkeep
+|turn|20
+|
+|move|p1a: Moltres|Heat Wave|p2a: Gyarados
+|-resisted|p2a: Gyarados
+|-damage|p2a: Gyarados|0 fnt
+|faint|p2a: Gyarados
+|
+|switch|p2a: Milotic|Milotic, M|100/100
+|
+|upkeep
+|turn|21
+|
+|move|p2a: Milotic|Dive||[still]
+|-prepare|p2a: Milotic|Dive
+|move|p1a: Moltres|Heat Wave|p2a: Milotic|[miss]
+|-miss|p1a: Moltres|p2a: Milotic
+|
+|upkeep
+|turn|22
+|
+|move|p2a: Milotic|Dive|p1a: Moltres|[from] lockedmove
+|-supereffective|p1a: Moltres
+|-damage|p1a: Moltres|28/384
+|move|p1a: Moltres|Heat Wave|p2a: Milotic
+|-resisted|p2a: Milotic
+|-crit|p2a: Milotic
+|-damage|p2a: Milotic|58/100
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Milotic|Dive||[still]
+|-prepare|p2a: Milotic|Dive
+|move|p1a: Moltres|Heat Wave|p2a: Milotic|[miss]
+|-miss|p1a: Moltres|p2a: Milotic
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Milotic|Dive|p1a: Moltres|[from] lockedmove
+|-supereffective|p1a: Moltres
+|-damage|p1a: Moltres|0 fnt
+|faint|p1a: Moltres
+|
+|switch|p1a: Ludicolo|Ludicolo, M|364/364
+|
+|upkeep
+|turn|25
+|
+|move|p2a: Milotic|Swift|p1a: Ludicolo
+|-damage|p1a: Ludicolo|329/364
+|move|p1a: Ludicolo|Razor Leaf|p2a: Milotic
+|-supereffective|p2a: Milotic
+|-damage|p2a: Milotic|24/100
+|
+|upkeep
+|turn|26
+|
+|move|p2a: Milotic|Swift|p1a: Ludicolo
+|-damage|p1a: Ludicolo|293/364
+|move|p1a: Ludicolo|Razor Leaf|p2a: Milotic
+|-supereffective|p2a: Milotic
+|-damage|p2a: Milotic|0 fnt
+|faint|p2a: Milotic
+|
+|switch|p2a: Moltres|Moltres|100/100
+|
+|upkeep
+|turn|27
+|
+|move|p2a: Moltres|Heat Wave|p1a: Ludicolo
+|-damage|p1a: Ludicolo|170/364
+|move|p1a: Ludicolo|Mega Kick|p2a: Moltres
+|-damage|p2a: Moltres|82/100
+|
+|upkeep
+|turn|28
+|
+|move|p2a: Moltres|Heat Wave|p1a: Ludicolo
+|-damage|p1a: Ludicolo|47/364
+|move|p1a: Ludicolo|Mega Kick|p2a: Moltres|[miss]
+|-miss|p1a: Ludicolo|p2a: Moltres
+|
+|upkeep
+|turn|29
+|
+|move|p2a: Moltres|Heat Wave|p1a: Ludicolo
+|-damage|p1a: Ludicolo|0 fnt
+|faint|p1a: Ludicolo
+|
+|switch|p1a: Marowak|Marowak, F|262/262
+|
+|upkeep
+|turn|30
+|
+|move|p2a: Moltres|Heat Wave|p1a: Marowak
+|-damage|p1a: Marowak|86/262
+|move|p1a: Marowak|Rock Slide|p2a: Moltres
+|-supereffective|p2a: Moltres
+|-damage|p2a: Moltres|0 fnt
+|faint|p2a: Moltres
+|
+|win|pokeevo-a-82550eec
+|deinit

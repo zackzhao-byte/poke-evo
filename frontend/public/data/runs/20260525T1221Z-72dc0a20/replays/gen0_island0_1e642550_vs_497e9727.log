@@ -1,0 +1,294 @@
+>battle-gen3ou-24933
+|init|battle
+|title|pokeevo-a-6bd28b01 vs. pokeevo-b-6bd28b01
+|j|☆pokeevo-a-6bd28b01
+|j|☆pokeevo-b-6bd28b01
+|gametype|singles
+|player|p1|pokeevo-a-6bd28b01|2|
+|player|p2|pokeevo-b-6bd28b01|265|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Registeel|Registeel|364/364
+|switch|p2a: Charizard|Charizard, F|100/100
+|turn|1
+|
+|move|p2a: Charizard|Secret Power|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|349/364
+|move|p1a: Registeel|Strength|p2a: Charizard
+|-damage|p2a: Charizard|67/100
+|
+|upkeep
+|turn|2
+|
+|move|p2a: Charizard|Secret Power|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|334/364
+|move|p1a: Registeel|Strength|p2a: Charizard
+|-damage|p2a: Charizard|33/100
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Charizard|Secret Power|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|321/364
+|move|p1a: Registeel|Strength|p2a: Charizard
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|
+|switch|p2a: Breloom|Breloom, M|100/100
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Breloom|Iron Tail|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|274/364
+|move|p1a: Registeel|Strength|p2a: Breloom
+|-damage|p2a: Breloom|55/100
+|
+|upkeep
+|turn|5
+|
+|move|p2a: Breloom|Iron Tail|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|226/364
+|move|p1a: Registeel|Strength|p2a: Breloom
+|-damage|p2a: Breloom|13/100
+|
+|upkeep
+|turn|6
+|
+|move|p2a: Breloom|Iron Tail|p1a: Registeel
+|-resisted|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|140/364
+|move|p1a: Registeel|Strength|p2a: Breloom
+|-damage|p2a: Breloom|0 fnt
+|faint|p2a: Breloom
+|
+|switch|p2a: Ludicolo|Ludicolo, M|100/100
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Ludicolo|Fire Punch|p1a: Registeel
+|-supereffective|p1a: Registeel
+|-damage|p1a: Registeel|67/364
+|move|p1a: Registeel|Strength|p2a: Ludicolo
+|-damage|p2a: Ludicolo|72/100
+|
+|upkeep
+|turn|8
+|
+|move|p2a: Ludicolo|Fire Punch|p1a: Registeel
+|-supereffective|p1a: Registeel
+|-damage|p1a: Registeel|0 fnt
+|faint|p1a: Registeel
+|
+|switch|p1a: Salamence|Salamence, F|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Ludicolo|atk|1
+|
+|upkeep
+|turn|9
+|
+|move|p1a: Salamence|Headbutt|p2a: Ludicolo
+|-damage|p2a: Ludicolo|53/100
+|move|p2a: Ludicolo|Fire Punch|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|369/394
+|
+|upkeep
+|turn|10
+|
+|move|p1a: Salamence|Headbutt|p2a: Ludicolo
+|-damage|p2a: Ludicolo|33/100
+|move|p2a: Ludicolo|Fire Punch|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|344/394
+|
+|upkeep
+|turn|11
+|
+|move|p1a: Salamence|Headbutt|p2a: Ludicolo
+|-damage|p2a: Ludicolo|10/100
+|move|p2a: Ludicolo|Fire Punch|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|318/394
+|
+|upkeep
+|turn|12
+|
+|move|p1a: Salamence|Headbutt|p2a: Ludicolo
+|-damage|p2a: Ludicolo|0 fnt
+|faint|p2a: Ludicolo
+|
+|switch|p2a: Regice|Regice|100/100
+|
+|upkeep
+|turn|13
+|
+|switch|p1a: Metagross|Metagross|364/364
+|move|p2a: Regice|Ice Beam|p1a: Metagross
+|-resisted|p1a: Metagross
+|-crit|p1a: Metagross
+|-damage|p1a: Metagross|243/364
+|
+|upkeep
+|turn|14
+|
+|move|p2a: Regice|Ice Beam|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|181/364
+|move|p1a: Metagross|Explosion|p2a: Regice
+|-damage|p2a: Regice|0 fnt
+|faint|p1a: Metagross
+|faint|p2a: Regice
+|
+|switch|p2a: Raikou|Raikou|100/100
+|switch|p1a: Jirachi|Jirachi|404/404
+|
+|upkeep
+|turn|15
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|384/404
+|move|p1a: Jirachi|Double-Edge|p2a: Raikou
+|-damage|p2a: Raikou|72/100
+|-damage|p1a: Jirachi|348/404|[from] Recoil|[of] p2a: Raikou
+|
+|upkeep
+|turn|16
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|325/404
+|-status|p1a: Jirachi|par
+|move|p1a: Jirachi|Double-Edge|p2a: Raikou
+|-damage|p2a: Raikou|39/100
+|-damage|p1a: Jirachi|283/404 par|[from] Recoil|[of] p2a: Raikou
+|
+|upkeep
+|turn|17
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|261/404 par
+|cant|p1a: Jirachi|par
+|
+|upkeep
+|turn|18
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|241/404 par
+|cant|p1a: Jirachi|par
+|
+|upkeep
+|turn|19
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|222/404 par
+|cant|p1a: Jirachi|par
+|
+|upkeep
+|turn|20
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|203/404 par
+|move|p1a: Jirachi|Double-Edge|p2a: Raikou
+|-damage|p2a: Raikou|9/100
+|-damage|p1a: Jirachi|165/404 par|[from] Recoil|[of] p2a: Raikou
+|
+|upkeep
+|turn|21
+|
+|move|p2a: Raikou|Secret Power|p1a: Jirachi
+|-resisted|p1a: Jirachi
+|-damage|p1a: Jirachi|143/404 par
+|move|p1a: Jirachi|Double-Edge|p2a: Raikou
+|-damage|p2a: Raikou|0 fnt
+|-damage|p1a: Jirachi|133/404 par|[from] Recoil|[of] p2a: Raikou
+|faint|p2a: Raikou
+|
+|switch|p2a: Aerodactyl|Aerodactyl, M|100/100
+|
+|upkeep
+|turn|22
+|
+|move|p2a: Aerodactyl|Thief|p1a: Jirachi
+|-damage|p1a: Jirachi|119/404 par
+|move|p1a: Jirachi|Double-Edge|p2a: Aerodactyl
+|-resisted|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|81/100
+|-damage|p1a: Jirachi|95/404 par|[from] Recoil|[of] p2a: Aerodactyl
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Aerodactyl|Thief|p1a: Jirachi
+|-damage|p1a: Jirachi|81/404 par
+|move|p1a: Jirachi|Double-Edge|p2a: Aerodactyl
+|-resisted|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|64/100
+|-damage|p1a: Jirachi|61/404 par|[from] Recoil|[of] p2a: Aerodactyl
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Aerodactyl|Thief|p1a: Jirachi
+|-damage|p1a: Jirachi|46/404 par
+|cant|p1a: Jirachi|par
+|
+|upkeep
+|turn|25
+|
+|move|p2a: Aerodactyl|Thief|p1a: Jirachi
+|-damage|p1a: Jirachi|31/404 par
+|move|p1a: Jirachi|Double-Edge|p2a: Aerodactyl
+|-resisted|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|45/100
+|-damage|p1a: Jirachi|9/404 par|[from] Recoil|[of] p2a: Aerodactyl
+|
+|upkeep
+|turn|26
+|
+|move|p2a: Aerodactyl|Thief|p1a: Jirachi
+|-damage|p1a: Jirachi|0 fnt
+|faint|p1a: Jirachi
+|
+|switch|p1a: Kingdra|Kingdra, M|354/354
+|
+|upkeep
+|turn|27
+|
+|move|p2a: Aerodactyl|Thief|p1a: Kingdra
+|-damage|p1a: Kingdra|333/354
+|move|p1a: Kingdra|Water Pulse|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|0 fnt
+|faint|p2a: Aerodactyl
+|
+|win|pokeevo-a-6bd28b01
+|deinit

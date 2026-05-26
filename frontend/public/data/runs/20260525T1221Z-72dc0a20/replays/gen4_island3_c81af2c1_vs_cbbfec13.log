@@ -1,0 +1,188 @@
+>battle-gen3ou-26291
+|init|battle
+|title|pokeevo-a-cdd57545 vs. pokeevo-b-cdd57545
+|j|☆pokeevo-a-cdd57545
+|j|☆pokeevo-b-cdd57545
+|gametype|singles
+|player|p1|pokeevo-a-cdd57545|101|
+|player|p2|pokeevo-b-cdd57545|2|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Kingdra|Kingdra, F|354/354
+|switch|p2a: Breloom|Breloom, F|100/100
+|turn|1
+|
+|move|p2a: Breloom|Hyper Beam|p1a: Kingdra
+|-damage|p1a: Kingdra|152/354
+|-mustrecharge|p2a: Breloom
+|move|p1a: Kingdra|Surf|p2a: Breloom
+|-resisted|p2a: Breloom
+|-damage|p2a: Breloom|69/100
+|
+|upkeep
+|turn|2
+|
+|cant|p2a: Breloom|recharge
+|move|p1a: Kingdra|Surf|p2a: Breloom
+|-resisted|p2a: Breloom
+|-damage|p2a: Breloom|36/100
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Breloom|Hyper Beam|p1a: Kingdra
+|-damage|p1a: Kingdra|0 fnt
+|-mustrecharge|p2a: Breloom
+|faint|p1a: Kingdra
+|
+|switch|p1a: Charizard|Charizard, F|298/298
+|
+|upkeep
+|turn|4
+|
+|move|p1a: Charizard|Flamethrower|p2a: Breloom
+|-supereffective|p2a: Breloom
+|-damage|p2a: Breloom|0 fnt
+|faint|p2a: Breloom
+|
+|switch|p2a: Aerodactyl|Aerodactyl, M|100/100
+|
+|upkeep
+|turn|5
+|
+|switch|p1a: Magneton|Magneton|242/242
+|move|p2a: Aerodactyl|Rock Slide|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|193/242
+|
+|upkeep
+|turn|6
+|
+|move|p2a: Aerodactyl|Rock Slide|p1a: Magneton|[miss]
+|-miss|p2a: Aerodactyl|p1a: Magneton
+|move|p1a: Magneton|Shock Wave|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|25/100
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Aerodactyl|Rock Slide|p1a: Magneton|[miss]
+|-miss|p2a: Aerodactyl|p1a: Magneton
+|move|p1a: Magneton|Shock Wave|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|0 fnt
+|faint|p2a: Aerodactyl
+|
+|switch|p2a: Kingdra|Kingdra, F|100/100
+|
+|upkeep
+|turn|8
+|
+|move|p2a: Kingdra|Surf|p1a: Magneton
+|-damage|p1a: Magneton|48/242
+|move|p1a: Magneton|Shock Wave|p2a: Kingdra
+|-damage|p2a: Kingdra|63/100
+|
+|upkeep
+|turn|9
+|
+|move|p2a: Kingdra|Surf|p1a: Magneton
+|-damage|p1a: Magneton|0 fnt
+|faint|p1a: Magneton
+|
+|switch|p1a: Salamence|Salamence, F|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Kingdra|atk|1
+|
+|upkeep
+|turn|10
+|
+|move|p2a: Kingdra|Surf|p1a: Salamence
+|-resisted|p1a: Salamence
+|-crit|p1a: Salamence
+|-damage|p1a: Salamence|251/394
+|move|p1a: Salamence|Hyper Beam|p2a: Kingdra
+|-damage|p2a: Kingdra|0 fnt
+|-mustrecharge|p1a: Salamence
+|faint|p2a: Kingdra
+|
+|switch|p2a: Magneton|Magneton|100/100
+|
+|upkeep
+|turn|11
+|
+|move|p2a: Magneton|Shock Wave|p1a: Salamence
+|-damage|p1a: Salamence|122/394
+|cant|p1a: Salamence|recharge
+|
+|upkeep
+|turn|12
+|
+|move|p2a: Magneton|Shock Wave|p1a: Salamence
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|
+|switch|p1a: Charizard|Charizard, F|298/298
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Charizard|Flamethrower|p2a: Magneton
+|-supereffective|p2a: Magneton
+|-damage|p2a: Magneton|0 fnt
+|faint|p2a: Magneton
+|
+|switch|p2a: Salamence|Salamence, M|100/100
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Charizard|atk|1
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Charizard|Outrage|p2a: Salamence
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|40/100
+|move|p2a: Salamence|Hyper Beam|p1a: Charizard
+|-damage|p1a: Charizard|64/298
+|-mustrecharge|p2a: Salamence
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Charizard|Outrage|p2a: Salamence|[from] lockedmove
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|
+|switch|p2a: Registeel|Registeel|100/100
+|
+|-start|p1a: Charizard|confusion|[fatigue]
+|upkeep
+|-enditem|p1a: Charizard|Lum Berry|[eat]
+|-end|p1a: Charizard|confusion
+|turn|16
+|
+|move|p1a: Charizard|Flamethrower|p2a: Registeel
+|-supereffective|p2a: Registeel
+|-damage|p2a: Registeel|0 fnt
+|faint|p2a: Registeel
+|
+|win|pokeevo-a-cdd57545
+|deinit

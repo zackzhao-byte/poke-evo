@@ -1,0 +1,238 @@
+>battle-gen3ou-29233
+|init|battle
+|title|pokeevo-a-8cf49cdd vs. pokeevo-b-8cf49cdd
+|j|☆pokeevo-a-8cf49cdd
+|j|☆pokeevo-b-8cf49cdd
+|gametype|singles
+|player|p1|pokeevo-a-8cf49cdd|1|
+|player|p2|pokeevo-b-8cf49cdd|2|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Milotic|Milotic, F|394/394
+|switch|p2a: Heracross|Heracross, F|100/100
+|turn|1
+|
+|move|p2a: Heracross|Earthquake|p1a: Milotic
+|-damage|p1a: Milotic|243/394
+|move|p1a: Milotic|Surf|p2a: Heracross
+|-damage|p2a: Heracross|58/100
+|
+|upkeep
+|turn|2
+|
+|move|p2a: Heracross|Earthquake|p1a: Milotic
+|-crit|p1a: Milotic
+|-damage|p1a: Milotic|0 fnt
+|faint|p1a: Milotic
+|
+|switch|p1a: Charizard|Charizard, F|298/298
+|
+|upkeep
+|turn|3
+|
+|switch|p2a: Aerodactyl|Aerodactyl, F|100/100
+|move|p1a: Charizard|Flamethrower|p2a: Aerodactyl
+|-resisted|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|75/100
+|-status|p2a: Aerodactyl|brn
+|
+|-damage|p2a: Aerodactyl|62/100 brn|[from] brn
+|upkeep
+|turn|4
+|
+|switch|p1a: Registeel|Registeel|302/302
+|move|p2a: Aerodactyl|Rock Slide|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|286/302
+|
+|-damage|p2a: Aerodactyl|50/100 brn|[from] brn
+|upkeep
+|turn|5
+|
+|move|p2a: Aerodactyl|Rock Slide|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|270/302
+|move|p1a: Registeel|Ice Punch|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|15/100 brn
+|
+|-damage|p2a: Aerodactyl|2/100 brn|[from] brn
+|upkeep
+|turn|6
+|
+|move|p2a: Aerodactyl|Rock Slide|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|253/302
+|cant|p1a: Registeel|flinch
+|
+|-damage|p2a: Aerodactyl|0 fnt|[from] brn
+|faint|p2a: Aerodactyl
+|upkeep
+|
+|switch|p2a: Heracross|Heracross, F|58/100
+|turn|7
+|
+|move|p2a: Heracross|Earthquake|p1a: Registeel
+|-supereffective|p1a: Registeel
+|-damage|p1a: Registeel|48/302
+|move|p1a: Registeel|Hyper Beam|p2a: Heracross
+|-damage|p2a: Heracross|21/100
+|-mustrecharge|p1a: Registeel
+|
+|upkeep
+|turn|8
+|
+|move|p2a: Heracross|Earthquake|p1a: Registeel
+|-supereffective|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|0 fnt
+|faint|p1a: Registeel
+|
+|switch|p1a: Charizard|Charizard, F|298/298
+|
+|upkeep
+|turn|9
+|
+|switch|p2a: Cloyster|Cloyster, F|100/100
+|move|p1a: Charizard|Flamethrower|p2a: Cloyster
+|-damage|p2a: Cloyster|0 fnt
+|faint|p2a: Cloyster
+|
+|switch|p2a: Milotic|Milotic, M|100/100
+|
+|upkeep
+|turn|10
+|
+|move|p1a: Charizard|Outrage|p2a: Milotic
+|-damage|p2a: Milotic|82/100
+|move|p2a: Milotic|Surf|p1a: Charizard
+|-supereffective|p1a: Charizard
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|
+|switch|p1a: Jolteon|Jolteon, F|334/334
+|
+|upkeep
+|turn|11
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Milotic
+|-supereffective|p2a: Milotic
+|-damage|p2a: Milotic|29/100
+|move|p2a: Milotic|Surf|p1a: Jolteon
+|-damage|p1a: Jolteon|190/334
+|
+|upkeep
+|turn|12
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Milotic
+|-supereffective|p2a: Milotic
+|-damage|p2a: Milotic|0 fnt
+|faint|p2a: Milotic
+|
+|switch|p2a: Magneton|Magneton|100/100
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|64/100
+|move|p2a: Magneton|Thunder|p1a: Jolteon
+|-heal|p1a: Jolteon|273/334|[from] ability: Volt Absorb|[of] p2a: Magneton
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|32/100
+|move|p2a: Magneton|Thunder|p1a: Jolteon
+|-heal|p1a: Jolteon|334/334|[from] ability: Volt Absorb|[of] p2a: Magneton
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|0 fnt
+|faint|p2a: Magneton
+|
+|switch|p2a: Heracross|Heracross, F|21/100
+|
+|upkeep
+|turn|16
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Heracross
+|-damage|p2a: Heracross|0 fnt
+|faint|p2a: Heracross
+|
+|switch|p2a: Registeel|Registeel|100/100
+|
+|upkeep
+|turn|17
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Registeel
+|-damage|p2a: Registeel|78/100
+|move|p2a: Registeel|Dynamic Punch|p1a: Jolteon|[miss]
+|-miss|p2a: Registeel|p1a: Jolteon
+|
+|upkeep
+|turn|18
+|
+|move|p1a: Jolteon|Thunderbolt|p2a: Registeel
+|-damage|p2a: Registeel|58/100
+|move|p2a: Registeel|Dynamic Punch|p1a: Jolteon
+|-damage|p1a: Jolteon|237/334
+|-start|p1a: Jolteon|confusion
+|
+|upkeep
+|turn|19
+|
+|-activate|p1a: Jolteon|confusion
+|move|p1a: Jolteon|Thunderbolt|p2a: Registeel
+|-damage|p2a: Registeel|35/100
+|move|p2a: Registeel|Dynamic Punch|p1a: Jolteon
+|-damage|p1a: Jolteon|142/334
+|
+|upkeep
+|turn|20
+|
+|-activate|p1a: Jolteon|confusion
+|-damage|p1a: Jolteon|99/334|[from] confusion
+|move|p2a: Registeel|Dynamic Punch|p1a: Jolteon
+|-damage|p1a: Jolteon|1/334
+|
+|upkeep
+|turn|21
+|
+|-activate|p1a: Jolteon|confusion
+|-damage|p1a: Jolteon|0 fnt|[from] confusion
+|faint|p1a: Jolteon
+|
+|switch|p1a: Kingdra|Kingdra, F|354/354
+|
+|upkeep
+|turn|22
+|
+|move|p1a: Kingdra|Surf|p2a: Registeel
+|-crit|p2a: Registeel
+|-damage|p2a: Registeel|0 fnt
+|faint|p2a: Registeel
+|
+|win|pokeevo-a-8cf49cdd

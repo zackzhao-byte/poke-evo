@@ -1,0 +1,216 @@
+>battle-gen3ou-26838
+|init|battle
+|title|pokeevo-a-a6418dcf vs. pokeevo-b-a6418dcf
+|j|☆pokeevo-a-a6418dcf
+|j|☆pokeevo-b-a6418dcf
+|gametype|singles
+|player|p1|pokeevo-a-a6418dcf|169|
+|player|p2|pokeevo-b-a6418dcf|2|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Jolteon|Jolteon, M|334/334
+|switch|p2a: Aerodactyl|Aerodactyl, F|100/100
+|turn|1
+|
+|move|p2a: Aerodactyl|Rock Slide|p1a: Jolteon
+|-damage|p1a: Jolteon|218/334
+|move|p1a: Jolteon|Thunder Shock|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-crit|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|18/100
+|-status|p2a: Aerodactyl|par
+|
+|upkeep
+|turn|2
+|
+|move|p1a: Jolteon|Thunder Shock|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|0 fnt
+|faint|p2a: Aerodactyl
+|
+|switch|p2a: Jolteon|Jolteon, F|100/100
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Jolteon|Take Down|p1a: Jolteon
+|-damage|p1a: Jolteon|158/334
+|-damage|p2a: Jolteon|96/100|[from] Recoil|[of] p1a: Jolteon
+|move|p1a: Jolteon|Hyper Beam|p2a: Jolteon
+|-damage|p2a: Jolteon|63/100
+|-mustrecharge|p1a: Jolteon
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Jolteon|Take Down|p1a: Jolteon
+|-damage|p1a: Jolteon|93/334
+|-damage|p2a: Jolteon|58/100|[from] Recoil|[of] p1a: Jolteon
+|cant|p1a: Jolteon|recharge
+|
+|upkeep
+|turn|5
+|
+|move|p2a: Jolteon|Take Down|p1a: Jolteon
+|-crit|p1a: Jolteon
+|-damage|p1a: Jolteon|0 fnt
+|-damage|p2a: Jolteon|51/100|[from] Recoil|[of] p1a: Jolteon
+|faint|p1a: Jolteon
+|
+|switch|p1a: Dugtrio|Dugtrio, F|274/274
+|
+|upkeep
+|turn|6
+|
+|move|p2a: Jolteon|Take Down|p1a: Dugtrio
+|-damage|p1a: Dugtrio|163/274
+|-damage|p2a: Jolteon|43/100|[from] Recoil|[of] p1a: Dugtrio
+|move|p1a: Dugtrio|Slash|p2a: Jolteon
+|-damage|p2a: Jolteon|16/100
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Jolteon|Take Down|p1a: Dugtrio
+|-damage|p1a: Dugtrio|54/274
+|-damage|p2a: Jolteon|8/100|[from] Recoil|[of] p1a: Dugtrio
+|move|p1a: Dugtrio|Slash|p2a: Jolteon
+|-damage|p2a: Jolteon|0 fnt
+|faint|p2a: Jolteon
+|
+|switch|p2a: Kingdra|Kingdra, M|100/100
+|
+|-enditem|p1a: Dugtrio|Petaya Berry|[eat]
+|-boost|p1a: Dugtrio|spa|1|[from] item: Petaya Berry
+|upkeep
+|turn|8
+|
+|move|p1a: Dugtrio|Feint Attack|p2a: Kingdra
+|-damage|p2a: Kingdra|88/100
+|move|p2a: Kingdra|Surf|p1a: Dugtrio
+|-supereffective|p1a: Dugtrio
+|-damage|p1a: Dugtrio|0 fnt
+|faint|p1a: Dugtrio
+|
+|switch|p1a: Salamence|Salamence, M|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Kingdra|atk|1
+|
+|upkeep
+|turn|9
+|
+|move|p2a: Kingdra|Surf|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|323/394
+|move|p1a: Salamence|Hyper Beam|p2a: Kingdra
+|-damage|p2a: Kingdra|11/100
+|-mustrecharge|p1a: Salamence
+|
+|upkeep
+|turn|10
+|
+|move|p2a: Kingdra|Surf|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|252/394
+|cant|p1a: Salamence|recharge
+|
+|upkeep
+|turn|11
+|
+|move|p2a: Kingdra|Surf|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|183/394
+|move|p1a: Salamence|Hyper Beam|p2a: Kingdra
+|-damage|p2a: Kingdra|0 fnt
+|-mustrecharge|p1a: Salamence
+|faint|p2a: Kingdra
+|
+|switch|p2a: Magneton|Magneton|100/100
+|
+|upkeep
+|turn|12
+|
+|move|p2a: Magneton|Thunderbolt|p1a: Salamence
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|
+|switch|p1a: Charizard|Charizard, F|298/298
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Charizard|Flamethrower|p2a: Magneton
+|-supereffective|p2a: Magneton
+|-damage|p2a: Magneton|0 fnt
+|faint|p2a: Magneton
+|
+|switch|p2a: Salamence|Salamence, M|100/100
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Charizard|atk|1
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Charizard|Outrage|p2a: Salamence
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|45/100
+|move|p2a: Salamence|Hyper Beam|p1a: Charizard
+|-damage|p1a: Charizard|72/298
+|-mustrecharge|p2a: Salamence
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Charizard|Outrage|p2a: Salamence|[from] lockedmove
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|
+|switch|p2a: Registeel|Registeel|100/100
+|
+|-start|p1a: Charizard|confusion|[fatigue]
+|upkeep
+|-enditem|p1a: Charizard|Lum Berry|[eat]
+|-end|p1a: Charizard|confusion
+|turn|16
+|
+|move|p1a: Charizard|Flamethrower|p2a: Registeel
+|-supereffective|p2a: Registeel
+|-damage|p2a: Registeel|13/100
+|move|p2a: Registeel|Hyper Beam|p1a: Charizard
+|-crit|p1a: Charizard
+|-damage|p1a: Charizard|0 fnt
+|-mustrecharge|p2a: Registeel
+|faint|p1a: Charizard
+|
+|switch|p1a: Gyarados|Gyarados, F|394/394
+|-ability|p1a: Gyarados|Intimidate|boost
+|-fail|p2a: Registeel|unboost|[from] ability: Clear Body|[of] p2a: Registeel
+|
+|upkeep
+|turn|17
+|
+|cant|p2a: Registeel|recharge
+|move|p1a: Gyarados|Earthquake|p2a: Registeel
+|-supereffective|p2a: Registeel
+|-damage|p2a: Registeel|0 fnt
+|faint|p2a: Registeel
+|
+|win|pokeevo-a-a6418dcf
+|deinit

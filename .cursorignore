@@ -1,0 +1,9 @@
+# 长跑期间 Cursor fileWatcher + FSEvents 盯 runs/ 的高频文件 churn 是 load 的来源之一
+# (一次 run 写几千个 generations/cache/replay/logs 文件)。排除这些高 churn 目录,
+# 减少文件监视负载,长跑更稳。这些都是产物/日志,不需要编辑器索引。
+runs/
+logs/
+vendor/
+frontend/node_modules/
+frontend/dist/
+.venv/

@@ -1,0 +1,266 @@
+>battle-gen3ou-29749
+|init|battle
+|title|pokeevo-a-48676f30 vs. pokeevo-b-48676f30
+|j|☆pokeevo-a-48676f30
+|j|☆pokeevo-b-48676f30
+|gametype|singles
+|player|p1|pokeevo-a-48676f30|101|
+|player|p2|pokeevo-b-48676f30|101|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Charizard|Charizard, F|360/360
+|switch|p2a: Gengar|Gengar, M|100/100
+|turn|1
+|
+|move|p2a: Gengar|Thunderbolt|p1a: Charizard
+|-supereffective|p1a: Charizard
+|-damage|p1a: Charizard|88/360
+|-status|p1a: Charizard|par
+|move|p1a: Charizard|Overheat|p2a: Gengar
+|-damage|p2a: Gengar|0 fnt
+|-unboost|p1a: Charizard|spa|2
+|faint|p2a: Gengar
+|
+|switch|p2a: Raikou|Raikou|100/100
+|
+|-enditem|p1a: Charizard|Salac Berry|[eat]
+|-boost|p1a: Charizard|spe|1|[from] item: Salac Berry
+|upkeep
+|turn|2
+|
+|move|p2a: Raikou|Thunderbolt|p1a: Charizard
+|-supereffective|p1a: Charizard
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|
+|switch|p1a: Dugtrio|Dugtrio, F|274/274
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Raikou|Secret Power|p1a: Dugtrio
+|-damage|p1a: Dugtrio|175/274
+|-status|p1a: Dugtrio|par
+|move|p1a: Dugtrio|Slash|p2a: Raikou
+|-crit|p2a: Raikou
+|-damage|p2a: Raikou|57/100
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Raikou|Secret Power|p1a: Dugtrio
+|-damage|p1a: Dugtrio|78/274 par
+|cant|p1a: Dugtrio|par
+|
+|upkeep
+|turn|5
+|
+|move|p2a: Raikou|Secret Power|p1a: Dugtrio
+|-damage|p1a: Dugtrio|0 fnt
+|faint|p1a: Dugtrio
+|
+|switch|p1a: Raikou|Raikou|384/384
+|-ability|p1a: Raikou|Pressure|[silent]
+|
+|upkeep
+|turn|6
+|
+|move|p1a: Raikou|Body Slam|p2a: Raikou
+|-damage|p2a: Raikou|36/100
+|move|p2a: Raikou|Thunderbolt|p1a: Raikou
+|-resisted|p1a: Raikou
+|-damage|p1a: Raikou|320/384
+|
+|upkeep
+|turn|7
+|
+|move|p1a: Raikou|Body Slam|p2a: Raikou
+|-damage|p2a: Raikou|12/100
+|-status|p2a: Raikou|par
+|cant|p2a: Raikou|par
+|
+|upkeep
+|turn|8
+|
+|move|p1a: Raikou|Body Slam|p2a: Raikou
+|-damage|p2a: Raikou|0 fnt
+|faint|p2a: Raikou
+|
+|switch|p2a: Dugtrio|Dugtrio, M|100/100
+|
+|upkeep
+|turn|9
+|
+|move|p2a: Dugtrio|Fury Swipes|p1a: Raikou
+|-damage|p1a: Raikou|305/384
+|-damage|p1a: Raikou|289/384
+|-damage|p1a: Raikou|274/384
+|-hitcount|p1a: Raikou|3
+|move|p1a: Raikou|Body Slam|p2a: Dugtrio
+|-damage|p2a: Dugtrio|71/100
+|
+|upkeep
+|turn|10
+|
+|move|p1a: Raikou|Body Slam|p2a: Dugtrio
+|-damage|p2a: Dugtrio|44/100
+|move|p2a: Dugtrio|Fury Swipes|p1a: Raikou|[miss]
+|-miss|p2a: Dugtrio|p1a: Raikou
+|
+|upkeep
+|turn|11
+|
+|move|p1a: Raikou|Body Slam|p2a: Dugtrio
+|-damage|p2a: Dugtrio|14/100
+|move|p2a: Dugtrio|Fury Swipes|p1a: Raikou|[miss]
+|-miss|p2a: Dugtrio|p1a: Raikou
+|
+|-enditem|p2a: Dugtrio|Petaya Berry|[eat]
+|-boost|p2a: Dugtrio|spa|1|[from] item: Petaya Berry
+|upkeep
+|turn|12
+|
+|move|p1a: Raikou|Body Slam|p2a: Dugtrio
+|-damage|p2a: Dugtrio|0 fnt
+|faint|p2a: Dugtrio
+|
+|switch|p2a: Houndoom|Houndoom, F|100/100
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Houndoom
+|-damage|p2a: Houndoom|60/100
+|move|p2a: Houndoom|Double-Edge|p1a: Raikou
+|-damage|p1a: Raikou|153/384
+|-damage|p2a: Houndoom|48/100|[from] Recoil|[of] p1a: Raikou
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Houndoom
+|-damage|p2a: Houndoom|8/100
+|-status|p2a: Houndoom|par
+|cant|p2a: Houndoom|par
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Houndoom
+|-crit|p2a: Houndoom
+|-damage|p2a: Houndoom|0 fnt
+|faint|p2a: Houndoom
+|
+|switch|p2a: Registeel|Registeel|100/100
+|
+|upkeep
+|turn|16
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Registeel
+|-damage|p2a: Registeel|75/100
+|move|p2a: Registeel|Strength|p1a: Raikou
+|-damage|p1a: Raikou|66/384
+|
+|upkeep
+|turn|17
+|
+|move|p1a: Raikou|Thunderbolt|p2a: Registeel
+|-damage|p2a: Registeel|50/100
+|move|p2a: Registeel|Strength|p1a: Raikou
+|-damage|p1a: Raikou|0 fnt
+|faint|p1a: Raikou
+|
+|switch|p1a: Gyarados|Gyarados, M|394/394
+|-ability|p1a: Gyarados|Intimidate|boost
+|-fail|p2a: Registeel|unboost|[from] ability: Clear Body|[of] p2a: Registeel
+|
+|upkeep
+|turn|18
+|
+|move|p2a: Registeel|Strength|p1a: Gyarados
+|-damage|p1a: Gyarados|317/394
+|move|p1a: Gyarados|Earthquake|p2a: Registeel
+|-supereffective|p2a: Registeel
+|-damage|p2a: Registeel|4/100
+|
+|upkeep
+|turn|19
+|
+|move|p2a: Registeel|Strength|p1a: Gyarados
+|-damage|p1a: Gyarados|242/394
+|move|p1a: Gyarados|Earthquake|p2a: Registeel
+|-supereffective|p2a: Registeel
+|-damage|p2a: Registeel|0 fnt
+|faint|p2a: Registeel
+|
+|switch|p2a: Charizard|Charizard, M|100/100
+|
+|upkeep
+|turn|20
+|
+|move|p2a: Charizard|Secret Power|p1a: Gyarados
+|-damage|p1a: Gyarados|193/394
+|-status|p1a: Gyarados|par
+|cant|p1a: Gyarados|par
+|
+|upkeep
+|turn|21
+|
+|move|p2a: Charizard|Secret Power|p1a: Gyarados
+|-damage|p1a: Gyarados|143/394 par
+|move|p1a: Gyarados|Thunder|p2a: Charizard
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|63/100
+|
+|upkeep
+|turn|22
+|
+|move|p2a: Charizard|Secret Power|p1a: Gyarados
+|-damage|p1a: Gyarados|89/394 par
+|cant|p1a: Gyarados|par
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Charizard|Secret Power|p1a: Gyarados
+|-damage|p1a: Gyarados|41/394 par
+|cant|p1a: Gyarados|par
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Charizard|Secret Power|p1a: Gyarados
+|-damage|p1a: Gyarados|0 fnt
+|faint|p1a: Gyarados
+|
+|switch|p1a: Regice|Regice|302/302
+|
+|upkeep
+|turn|25
+|
+|move|p2a: Charizard|Secret Power|p1a: Regice
+|-damage|p1a: Regice|259/302
+|-status|p1a: Regice|par
+|move|p1a: Regice|Thunder|p2a: Charizard
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|0 fnt
+|-heal|p1a: Regice|287/302 par|[from] item: Shell Bell|[of] p2a: Charizard
+|faint|p2a: Charizard
+|
+|win|pokeevo-a-48676f30

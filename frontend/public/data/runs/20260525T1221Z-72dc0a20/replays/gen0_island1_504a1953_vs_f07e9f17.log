@@ -1,0 +1,1049 @@
+>battle-gen3ou-24972
+|init|battle
+|title|pokeevo-a-fee249ab vs. pokeevo-b-fee249ab
+|j|☆pokeevo-a-fee249ab
+|j|☆pokeevo-b-fee249ab
+|gametype|singles
+|player|p1|pokeevo-a-fee249ab|170|
+|player|p2|pokeevo-b-fee249ab|1|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Magneton|Magneton|242/242
+|switch|p2a: Marowak|Marowak, F|100/100
+|turn|1
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|switch|p1a: Salamence|Salamence, F|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Marowak|atk|1
+|move|p2a: Marowak|Focus Punch|p1a: Salamence
+|-resisted|p1a: Salamence
+|-damage|p1a: Salamence|350/394
+|
+|upkeep
+|turn|2
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|move|p2a: Marowak|Focus Punch|p1a: Salamence|[miss]
+|-miss|p2a: Marowak|p1a: Salamence
+|
+|upkeep
+|turn|3
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly|p2a: Marowak|[from] lockedmove
+|-damage|p2a: Marowak|65/100
+|move|p2a: Marowak|Focus Punch||[still]
+|cant|p2a: Marowak|Focus Punch|Focus Punch
+|
+|upkeep
+|turn|4
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|move|p2a: Marowak|Focus Punch|p1a: Salamence|[miss]
+|-miss|p2a: Marowak|p1a: Salamence
+|
+|upkeep
+|turn|5
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly|p2a: Marowak|[from] lockedmove
+|-damage|p2a: Marowak|32/100
+|move|p2a: Marowak|Focus Punch||[still]
+|cant|p2a: Marowak|Focus Punch|Focus Punch
+|
+|upkeep
+|turn|6
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|move|p2a: Marowak|Focus Punch|p1a: Salamence|[miss]
+|-miss|p2a: Marowak|p1a: Salamence
+|
+|upkeep
+|turn|7
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly|p2a: Marowak|[from] lockedmove
+|-damage|p2a: Marowak|1/100
+|move|p2a: Marowak|Focus Punch||[still]
+|cant|p2a: Marowak|Focus Punch|Focus Punch
+|
+|upkeep
+|turn|8
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|move|p2a: Marowak|Focus Punch|p1a: Salamence|[miss]
+|-miss|p2a: Marowak|p1a: Salamence
+|
+|upkeep
+|turn|9
+|
+|-singleturn|p2a: Marowak|move: Focus Punch
+|move|p1a: Salamence|Fly|p2a: Marowak|[from] lockedmove
+|-damage|p2a: Marowak|0 fnt
+|faint|p2a: Marowak
+|
+|switch|p2a: Regice|Regice|100/100
+|
+|upkeep
+|turn|10
+|
+|switch|p1a: Magneton|Magneton|242/242
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|215/242
+|-status|p1a: Magneton|par
+|
+|upkeep
+|turn|11
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|190/242 par
+|cant|p1a: Magneton|par
+|
+|upkeep
+|turn|12
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|162/242 par
+|cant|p1a: Magneton|par
+|
+|upkeep
+|turn|13
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|133/242 par
+|move|p1a: Magneton|Sonic Boom|p2a: Regice
+|-damage|p2a: Regice|95/100
+|-heal|p1a: Magneton|135/242 par|[from] item: Shell Bell|[of] p2a: Regice
+|
+|upkeep
+|turn|14
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|108/242 par
+|move|p1a: Magneton|Sonic Boom|p2a: Regice
+|-damage|p2a: Regice|90/100
+|-heal|p1a: Magneton|110/242 par|[from] item: Shell Bell|[of] p2a: Regice
+|
+|upkeep
+|turn|15
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|86/242 par
+|move|p1a: Magneton|Sonic Boom|p2a: Regice
+|-damage|p2a: Regice|84/100
+|-heal|p1a: Magneton|88/242 par|[from] item: Shell Bell|[of] p2a: Regice
+|
+|upkeep
+|turn|16
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|63/242 par
+|cant|p1a: Magneton|par
+|
+|upkeep
+|turn|17
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|37/242 par
+|move|p1a: Magneton|Sonic Boom|p2a: Regice
+|-damage|p2a: Regice|79/100
+|-heal|p1a: Magneton|39/242 par|[from] item: Shell Bell|[of] p2a: Regice
+|
+|upkeep
+|turn|18
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|12/242 par
+|cant|p1a: Magneton|par
+|
+|upkeep
+|turn|19
+|
+|move|p2a: Regice|Body Slam|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|0 fnt
+|faint|p1a: Magneton
+|
+|switch|p1a: Registeel|Registeel|364/364
+|
+|upkeep
+|turn|20
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|331/364
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice
+|-supereffective|p2a: Regice
+|-damage|p2a: Regice|46/100
+|-start|p2a: Regice|confusion
+|
+|upkeep
+|turn|21
+|
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|-activate|p2a: Regice|confusion
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|317/364
+|
+|upkeep
+|turn|22
+|
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|-end|p2a: Regice|confusion
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|301/364
+|-status|p1a: Registeel|par
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|286/364 par
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|270/364 par
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|
+|upkeep
+|turn|25
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|255/364 par
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|
+|upkeep
+|turn|26
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|239/364 par
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice|[miss]
+|-miss|p1a: Registeel|p2a: Regice
+|
+|upkeep
+|turn|27
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|224/364 par
+|move|p1a: Registeel|Dynamic Punch|p2a: Regice
+|-supereffective|p2a: Regice
+|-damage|p2a: Regice|12/100
+|-start|p2a: Regice|confusion
+|
+|upkeep
+|turn|28
+|
+|-activate|p2a: Regice|confusion
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|209/364 par
+|cant|p1a: Registeel|par
+|
+|upkeep
+|turn|29
+|
+|-activate|p2a: Regice|confusion
+|-damage|p2a: Regice|5/100|[from] confusion
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|30
+|
+|-end|p2a: Regice|confusion
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|348/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|31
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|334/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|32
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|301/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|33
+|
+|cant|p1a: Registeel|slp
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|347/364 slp
+|
+|upkeep
+|turn|34
+|
+|move|p2a: Regice|Body Slam|p1a: Registeel
+|-resisted|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|318/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|35
+|
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|move|p2a: Regice|Struggle|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|326/364 slp
+|-damage|p2a: Regice|3/100|[from] Recoil|[of] p1a: Registeel
+|
+|upkeep
+|turn|36
+|
+|move|p2a: Regice|Struggle|p1a: Registeel
+|-damage|p1a: Registeel|308/364 slp
+|-damage|p2a: Regice|2/100|[from] Recoil|[of] p1a: Registeel
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|37
+|
+|move|p2a: Regice|Struggle|p1a: Registeel
+|-damage|p1a: Registeel|288/364 slp
+|-damage|p2a: Regice|0 fnt|[from] Recoil|[of] p1a: Registeel
+|faint|p2a: Regice
+|
+|switch|p2a: Claydol|Claydol|100/100
+|
+|upkeep
+|turn|38
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|39
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|261/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|40
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|41
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|42
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|43
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|44
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|45
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|311/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|46
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|47
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|48
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|49
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|50
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|51
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|311/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|52
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|53
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|337/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|54
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|55
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|56
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|57
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|312/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|58
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|59
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|336/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|60
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|61
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|338/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|62
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|63
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-crit|p1a: Registeel
+|-damage|p1a: Registeel|281/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|64
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|65
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|340/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|66
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|67
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|339/364 slp
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|68
+|
+|move|p2a: Claydol|Solar Beam||[still]
+|-prepare|p2a: Claydol|Solar Beam
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|69
+|
+|move|p2a: Claydol|Solar Beam|p1a: Registeel|[from] lockedmove
+|-resisted|p1a: Registeel
+|-damage|p1a: Registeel|314/364 slp
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-status|p1a: Registeel|slp|[from] move: Rest
+|-heal|p1a: Registeel|364/364 slp|[silent]
+|
+|upkeep
+|turn|70
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|71
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|cant|p1a: Registeel|slp
+|
+|upkeep
+|turn|72
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|-curestatus|p1a: Registeel|slp|[msg]
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-fail|p1a: Registeel|heal
+|
+|upkeep
+|turn|73
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Rest|p1a: Registeel
+|-fail|p1a: Registeel|heal
+|
+|upkeep
+|turn|74
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On|p2a: Claydol
+|-activate|p1a: Registeel|move: Lock-On|[of] p2a: Claydol
+|
+|upkeep
+|turn|75
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On||[still]
+|-fail|p1a: Registeel
+|
+|upkeep
+|turn|76
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On|p2a: Claydol
+|-activate|p1a: Registeel|move: Lock-On|[of] p2a: Claydol
+|
+|upkeep
+|turn|77
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On||[still]
+|-fail|p1a: Registeel
+|
+|upkeep
+|turn|78
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On|p2a: Claydol
+|-activate|p1a: Registeel|move: Lock-On|[of] p2a: Claydol
+|
+|upkeep
+|turn|79
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On||[still]
+|-fail|p1a: Registeel
+|
+|upkeep
+|turn|80
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On|p2a: Claydol
+|-activate|p1a: Registeel|move: Lock-On|[of] p2a: Claydol
+|
+|upkeep
+|turn|81
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Lock-On||[still]
+|-fail|p1a: Registeel
+|
+|upkeep
+|turn|82
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|83
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|84
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|85
+|
+|move|p2a: Claydol|Sleep Talk|p2a: Claydol
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|86
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-start|p2a: Claydol|Substitute
+|-damage|p2a: Claydol|76/100
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|87
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|-unboost|p1a: Registeel|spe|1
+|-boost|p1a: Registeel|atk|1
+|-boost|p1a: Registeel|def|1
+|
+|upkeep
+|turn|88
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|89
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|90
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|91
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|92
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|93
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|94
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|95
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|96
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|97
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Curse|p1a: Registeel
+|
+|upkeep
+|turn|98
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-fail|p2a: Claydol|move: Substitute
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-end|p2a: Claydol|Substitute
+|-damage|p1a: Registeel|348/364|[from] Recoil|[of] p2a: Claydol
+|
+|upkeep
+|turn|99
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-start|p2a: Claydol|Substitute
+|-damage|p2a: Claydol|51/100
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-end|p2a: Claydol|Substitute
+|-damage|p1a: Registeel|332/364|[from] Recoil|[of] p2a: Claydol
+|
+|upkeep
+|turn|100
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-start|p2a: Claydol|Substitute
+|-damage|p2a: Claydol|26/100
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-end|p2a: Claydol|Substitute
+|-damage|p1a: Registeel|316/364|[from] Recoil|[of] p2a: Claydol
+|
+|upkeep
+|turn|101
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Substitute|p2a: Claydol
+|-start|p2a: Claydol|Substitute
+|-damage|p2a: Claydol|1/100
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-end|p2a: Claydol|Substitute
+|-damage|p1a: Registeel|300/364|[from] Recoil|[of] p2a: Claydol
+|
+|upkeep
+|turn|102
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Protect|p2a: Claydol
+|-singleturn|p2a: Claydol|Protect
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-activate|p2a: Claydol|Protect
+|
+|upkeep
+|turn|103
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Claydol|Protect||[still]
+|-fail|p2a: Claydol
+|move|p1a: Registeel|Struggle|p2a: Claydol
+|-damage|p2a: Claydol|0 fnt
+|-damage|p1a: Registeel|299/364|[from] Recoil|[of] p2a: Claydol
+|faint|p2a: Claydol
+|
+|switch|p2a: Hariyama|Hariyama, M|100/100
+|
+|upkeep
+|turn|104
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Hariyama|Dynamic Punch|p1a: Registeel|[miss]
+|-miss|p2a: Hariyama|p1a: Registeel
+|move|p1a: Registeel|Struggle|p2a: Hariyama
+|-damage|p2a: Hariyama|66/100
+|-damage|p1a: Registeel|257/364|[from] Recoil|[of] p2a: Hariyama
+|
+|upkeep
+|turn|105
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Hariyama|Dynamic Punch|p1a: Registeel|[miss]
+|-miss|p2a: Hariyama|p1a: Registeel
+|move|p1a: Registeel|Struggle|p2a: Hariyama
+|-damage|p2a: Hariyama|29/100
+|-damage|p1a: Registeel|212/364|[from] Recoil|[of] p2a: Hariyama
+|
+|upkeep
+|turn|106
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Hariyama|Dynamic Punch|p1a: Registeel|[miss]
+|-miss|p2a: Hariyama|p1a: Registeel
+|move|p1a: Registeel|Struggle|p2a: Hariyama
+|-damage|p2a: Hariyama|0 fnt
+|-damage|p1a: Registeel|177/364|[from] Recoil|[of] p2a: Hariyama
+|faint|p2a: Hariyama
+|
+|switch|p2a: Raikou|Raikou|100/100
+|
+|upkeep
+|turn|107
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Raikou|Thunder Shock|p1a: Registeel
+|-damage|p1a: Registeel|141/364
+|move|p1a: Registeel|Struggle|p2a: Raikou
+|-damage|p2a: Raikou|54/100
+|-damage|p1a: Registeel|104/364|[from] Recoil|[of] p2a: Raikou
+|
+|upkeep
+|turn|108
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Raikou|Thunder Shock|p1a: Registeel
+|-damage|p1a: Registeel|67/364
+|move|p1a: Registeel|Struggle|p2a: Raikou
+|-damage|p2a: Raikou|3/100
+|-damage|p1a: Registeel|26/364|[from] Recoil|[of] p2a: Raikou
+|
+|upkeep
+|turn|109
+|-activate|p1a: Registeel|move: Struggle
+|
+|move|p2a: Raikou|Thunder Shock|p1a: Registeel
+|-damage|p1a: Registeel|0 fnt
+|faint|p1a: Registeel
+|
+|switch|p1a: Regice|Regice|364/364
+|
+|upkeep
+|turn|110
+|
+|move|p2a: Raikou|Facade|p1a: Regice
+|-damage|p1a: Regice|317/364
+|move|p1a: Regice|Superpower|p2a: Raikou
+|-crit|p2a: Raikou
+|-damage|p2a: Raikou|0 fnt
+|-unboost|p1a: Regice|atk|1
+|-unboost|p1a: Regice|def|1
+|faint|p2a: Raikou
+|
+|switch|p2a: Kingdra|Kingdra, F|100/100
+|
+|upkeep
+|turn|111
+|
+|move|p2a: Kingdra|Hydro Pump|p1a: Regice|[miss]
+|-miss|p2a: Kingdra|p1a: Regice
+|move|p1a: Regice|Icy Wind|p2a: Kingdra
+|-damage|p2a: Kingdra|77/100
+|-unboost|p2a: Kingdra|spe|1
+|
+|upkeep
+|turn|112
+|
+|move|p2a: Kingdra|Hydro Pump|p1a: Regice
+|-damage|p1a: Regice|248/364
+|move|p1a: Regice|Icy Wind|p2a: Kingdra
+|-damage|p2a: Kingdra|53/100
+|-unboost|p2a: Kingdra|spe|1
+|
+|upkeep
+|turn|113
+|
+|move|p1a: Regice|Icy Wind|p2a: Kingdra
+|-damage|p2a: Kingdra|31/100
+|-unboost|p2a: Kingdra|spe|1
+|move|p2a: Kingdra|Hydro Pump|p1a: Regice
+|-damage|p1a: Regice|172/364
+|
+|-enditem|p2a: Kingdra|Sitrus Berry|[eat]
+|-heal|p2a: Kingdra|39/100|[from] item: Sitrus Berry
+|upkeep
+|turn|114
+|
+|move|p1a: Regice|Icy Wind|p2a: Kingdra
+|-damage|p2a: Kingdra|15/100
+|-unboost|p2a: Kingdra|spe|1
+|move|p2a: Kingdra|Hydro Pump|p1a: Regice|[miss]
+|-miss|p2a: Kingdra|p1a: Regice
+|
+|upkeep
+|turn|115
+|
+|move|p1a: Regice|Icy Wind|p2a: Kingdra
+|-damage|p2a: Kingdra|0 fnt
+|faint|p2a: Kingdra
+|
+|win|pokeevo-a-fee249ab
+|deinit

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "presets": {
+    "physical_sweeper": {"hp": 4,   "atk": 252, "def": 0,   "spa": 0,   "spd": 0,   "spe": 252},
+    "special_sweeper":  {"hp": 4,   "atk": 0,   "def": 0,   "spa": 252, "spd": 0,   "spe": 252},
+    "mixed_sweeper":    {"hp": 4,   "atk": 128, "def": 0,   "spa": 124, "spd": 0,   "spe": 252},
+    "bulky_physical":   {"hp": 252, "atk": 216, "def": 0,   "spa": 0,   "spd": 0,   "spe": 40},
+    "bulky_special":    {"hp": 252, "atk": 0,   "def": 0,   "spa": 216, "spd": 0,   "spe": 40},
+    "physical_wall":    {"hp": 252, "atk": 0,   "def": 252, "spa": 0,   "spd": 4,   "spe": 0},
+    "special_wall":     {"hp": 252, "atk": 0,   "def": 4,   "spa": 0,   "spd": 252, "spe": 0},
+    "physical_tank":    {"hp": 252, "atk": 252, "def": 4,   "spa": 0,   "spd": 0,   "spe": 0},
+    "special_tank":     {"hp": 252, "atk": 0,   "def": 0,   "spa": 252, "spd": 4,   "spe": 0}
+  }
+}

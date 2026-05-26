@@ -1,0 +1,38 @@
+# Evolution — default run configuration
+# STUB: 本文件在 Step 1 建桩,参数取自 docs/design.md §7;接线在后续 step 完成。
+run:
+  generations: 40
+  seed: 20260515
+
+archipelago:
+  islands: 4
+  migration_interval: 5
+  migration_size: 2
+  ring_topology: true
+
+island:
+  population_size: 24
+  opponent_sample_k: 6
+  battles_per_matchup: 3
+
+# GA 算子参数(模块 D)。STUB:接线留给模块 F。键名与 GAParams 字段对齐,可直接解包。
+ga:
+  tournament_size: 3
+  gene_mutation_rate: 0.25
+  w_move: 0.5
+  w_item: 0.2
+  w_ev: 0.15
+  w_species: 0.15
+
+halloffame:
+  per_island_capacity: 8
+  global_capacity: 12
+
+battle:
+  format: gen3ou
+  base_port: 8000
+
+paths:
+  pool: data/gen3_pool.json
+  ev_presets: data/ev_presets.json
+  runs_dir: runs

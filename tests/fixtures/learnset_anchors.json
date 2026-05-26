@@ -1,0 +1,17 @@
+{
+  "must_learn": [
+    ["salamence", "dragondance"],
+    ["salamence", "earthquake"],
+    ["tyranitar", "rockslide"],
+    ["tyranitar", "crunch"],
+    ["blissey", "softboiled"],
+    ["blissey", "seismictoss"],
+    ["skarmory", "spikes"],
+    ["forretress", "spikes"]
+  ],
+  "must_not_learn": [
+    ["salamence", "pinmissile"],
+    ["magneton", "dynamicpunch"],
+    ["gengar", "earthquake"]
+  ]
+}

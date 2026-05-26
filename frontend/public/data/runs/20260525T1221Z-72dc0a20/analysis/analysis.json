@@ -1,0 +1,2290 @@
+{
+  "analysis_schema_version": "1.0",
+  "run_id": "20260525T1221Z-72dc0a20",
+  "generated_at": "2026-05-26T04:58:15.334089+00:00",
+  "config": {
+    "rps_step": 10,
+    "rps_min_total": 1,
+    "hof_baseline_mode": "union",
+    "hof_snapshot_generation": 0,
+    "archetype_threshold": 0.5,
+    "archetype_max_clusters": 8,
+    "no_figures": false,
+    "output_subdir": "analysis"
+  },
+  "archetype_catalog": [
+    {
+      "label": "A0",
+      "exemplar_hash": "4e8a3fdfa1113f15ce83a20b364ecd3b58369f6b",
+      "exemplar_species": [
+        "aerodactyl",
+        "milotic",
+        "kingdra",
+        "charizard",
+        "jolteon",
+        "heracross"
+      ],
+      "size_at_fit": 489
+    },
+    {
+      "label": "A1",
+      "exemplar_hash": "cef7fab1484658700814ee0d8fc87f47b15a2537",
+      "exemplar_species": [
+        "magneton",
+        "registeel",
+        "forretress",
+        "heracross",
+        "regice",
+        "cloyster"
+      ],
+      "size_at_fit": 96
+    },
+    {
+      "label": "A2",
+      "exemplar_hash": "505c131dc13f40ca31ae9f521aef8b7ab2fd6dca",
+      "exemplar_species": [
+        "milotic",
+        "ludicolo",
+        "gengar",
+        "jolteon",
+        "kingdra",
+        "metagross"
+      ],
+      "size_at_fit": 80
+    },
+    {
+      "label": "A3",
+      "exemplar_hash": "295b09f0f279deea0cf8a0004bd9328b429e5c56",
+      "exemplar_species": [
+        "gengar",
+        "kingdra",
+        "ludicolo",
+        "salamence",
+        "registeel",
+        "regice"
+      ],
+      "size_at_fit": 125
+    },
+    {
+      "label": "A4",
+      "exemplar_hash": "ba569a73f9ce206d248cd009bf361c4cadc59ff0",
+      "exemplar_species": [
+        "salamence",
+        "milotic",
+        "gyarados",
+        "aerodactyl",
+        "metagross",
+        "breloom"
+      ],
+      "size_at_fit": 22
+    },
+    {
+      "label": "A5",
+      "exemplar_hash": "aaa6d1799afc8936cd37e51409a9f73bd358e635",
+      "exemplar_species": [
+        "moltres",
+        "magneton",
+        "milotic",
+        "registeel",
+        "salamence",
+        "heracross"
+      ],
+      "size_at_fit": 14
+    },
+    {
+      "label": "A6",
+      "exemplar_hash": "91bf7c819889d8e06e0dda1adbf0e150bebb0ad3",
+      "exemplar_species": [
+        "gyarados",
+        "ludicolo",
+        "milotic",
+        "magneton",
+        "moltres",
+        "marowak"
+      ],
+      "size_at_fit": 14
+    },
+    {
+      "label": "A7",
+      "exemplar_hash": "a4eace84f7bb47fad0653756a50fbd665a86512a",
+      "exemplar_species": [
+        "moltres",
+        "aerodactyl",
+        "gyarados",
+        "gengar",
+        "ludicolo",
+        "milotic"
+      ],
+      "size_at_fit": 15
+    }
+  ],
+  "by_generation": [
+    {
+      "island_id": 0,
+      "generation": 0,
+      "best_fitness": 1.0,
+      "mean_fitness": 0.4342592592592593,
+      "diversity_index": 0.8799816345270884,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 2,
+        "A2": 3,
+        "A3": 2,
+        "A4": 0,
+        "A5": 1,
+        "A6": 2,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.038461538461538464
+    },
+    {
+      "island_id": 0,
+      "generation": 1,
+      "best_fitness": 0.888888888888889,
+      "mean_fitness": 0.49404761904761907,
+      "diversity_index": 0.7958349731076998,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 4,
+        "A3": 4,
+        "A4": 0,
+        "A5": 0,
+        "A6": 3,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.25
+    },
+    {
+      "island_id": 0,
+      "generation": 2,
+      "best_fitness": 0.7142857142857143,
+      "mean_fitness": 0.49156746031746024,
+      "diversity_index": 0.7432047750229562,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 1,
+        "A2": 2,
+        "A3": 6,
+        "A4": 0,
+        "A5": 1,
+        "A6": 1,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.48717948717948717
+    },
+    {
+      "island_id": 0,
+      "generation": 3,
+      "best_fitness": 0.7916666666666666,
+      "mean_fitness": 0.44753086419753085,
+      "diversity_index": 0.6986094713367436,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 3,
+        "A3": 1,
+        "A4": 0,
+        "A5": 2,
+        "A6": 5,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.5238095238095238
+    },
+    {
+      "island_id": 0,
+      "generation": 4,
+      "best_fitness": 0.7666666666666666,
+      "mean_fitness": 0.4496913580246913,
+      "diversity_index": 0.6862324544142722,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 0,
+        "A2": 5,
+        "A3": 0,
+        "A4": 0,
+        "A5": 4,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.3333333333333333
+    },
+    {
+      "island_id": 0,
+      "generation": 5,
+      "best_fitness": 0.7692307692307693,
+      "mean_fitness": 0.5576923076923077,
+      "diversity_index": 0.7107241243604875,
+      "archetype_histogram": {
+        "A0": 5,
+        "A1": 0,
+        "A2": 4,
+        "A3": 0,
+        "A4": 0,
+        "A5": 3,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7638888888888888
+    },
+    {
+      "island_id": 0,
+      "generation": 6,
+      "best_fitness": 0.8205128205128205,
+      "mean_fitness": 0.5534188034188035,
+      "diversity_index": 0.6903384494293583,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 0,
+        "A2": 3,
+        "A3": 1,
+        "A4": 0,
+        "A5": 2,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.7083333333333334
+    },
+    {
+      "island_id": 0,
+      "generation": 7,
+      "best_fitness": 0.8205128205128205,
+      "mean_fitness": 0.5918803418803419,
+      "diversity_index": 0.6720320083956446,
+      "archetype_histogram": {
+        "A0": 6,
+        "A1": 0,
+        "A2": 2,
+        "A3": 0,
+        "A4": 0,
+        "A5": 4,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7708333333333334
+    },
+    {
+      "island_id": 0,
+      "generation": 8,
+      "best_fitness": 0.8717948717948717,
+      "mean_fitness": 0.6084401709401709,
+      "diversity_index": 0.5682539682539682,
+      "archetype_histogram": {
+        "A0": 7,
+        "A1": 0,
+        "A2": 1,
+        "A3": 3,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8484848484848485
+    },
+    {
+      "island_id": 0,
+      "generation": 9,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.5977564102564102,
+      "diversity_index": 0.45656565656565656,
+      "archetype_histogram": {
+        "A0": 7,
+        "A1": 0,
+        "A2": 0,
+        "A3": 5,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8918918918918919
+    },
+    {
+      "island_id": 0,
+      "generation": 10,
+      "best_fitness": 0.8205128205128206,
+      "mean_fitness": 0.5659722222222222,
+      "diversity_index": 0.43268398268398267,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 0,
+        "A3": 1,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.9090909090909091
+    },
+    {
+      "island_id": 0,
+      "generation": 11,
+      "best_fitness": 0.8205128205128205,
+      "mean_fitness": 0.600605413105413,
+      "diversity_index": 0.33405483405483366,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.9191919191919192
+    },
+    {
+      "island_id": 0,
+      "generation": 12,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.6474358974358975,
+      "diversity_index": 0.2683982683982685,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.9351851851851852
+    },
+    {
+      "island_id": 0,
+      "generation": 13,
+      "best_fitness": 0.888888888888889,
+      "mean_fitness": 0.6712962962962963,
+      "diversity_index": 0.30952380952380953,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.9537037037037037
+    },
+    {
+      "island_id": 0,
+      "generation": 14,
+      "best_fitness": 0.7777777777777777,
+      "mean_fitness": 0.5660288785288785,
+      "diversity_index": 0.39956709956709957,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.9142857142857143
+    },
+    {
+      "island_id": 0,
+      "generation": 15,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.5730311355311355,
+      "diversity_index": 0.43888232979142067,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7333333333333333
+    },
+    {
+      "island_id": 0,
+      "generation": 16,
+      "best_fitness": 0.8461538461538461,
+      "mean_fitness": 0.5343406593406593,
+      "diversity_index": 0.34848484848484845,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6742424242424242
+    },
+    {
+      "island_id": 0,
+      "generation": 17,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.5793650793650794,
+      "diversity_index": 0.3517316017316016,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7569444444444444
+    },
+    {
+      "island_id": 0,
+      "generation": 18,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.6091269841269841,
+      "diversity_index": 0.3221500721500721,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7291666666666666
+    },
+    {
+      "island_id": 0,
+      "generation": 19,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.5912698412698413,
+      "diversity_index": 0.323953823953824,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7755102040816326
+    },
+    {
+      "island_id": 0,
+      "generation": 20,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.615079365079365,
+      "diversity_index": 0.3906926406926407,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7346938775510204
+    },
+    {
+      "island_id": 0,
+      "generation": 21,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.5831807081807082,
+      "diversity_index": 0.25360750360750367,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7185185185185186
+    },
+    {
+      "island_id": 0,
+      "generation": 22,
+      "best_fitness": 0.880952380952381,
+      "mean_fitness": 0.6309523809523809,
+      "diversity_index": 0.2817460317460318,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6802721088435374
+    },
+    {
+      "island_id": 0,
+      "generation": 23,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.6210317460317462,
+      "diversity_index": 0.3230880230880232,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7414965986394558
+    },
+    {
+      "island_id": 0,
+      "generation": 24,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.5873015873015873,
+      "diversity_index": 0.375901875901876,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7006802721088435
+    },
+    {
+      "island_id": 0,
+      "generation": 25,
+      "best_fitness": 0.7619047619047619,
+      "mean_fitness": 0.5873015873015873,
+      "diversity_index": 0.30699855699855677,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7074829931972789
+    },
+    {
+      "island_id": 0,
+      "generation": 26,
+      "best_fitness": 0.7142857142857143,
+      "mean_fitness": 0.5297619047619048,
+      "diversity_index": 0.3427128427128428,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7013888888888888
+    },
+    {
+      "island_id": 0,
+      "generation": 27,
+      "best_fitness": 0.7619047619047619,
+      "mean_fitness": 0.5952380952380953,
+      "diversity_index": 0.3235930735930736,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7013888888888888
+    },
+    {
+      "island_id": 0,
+      "generation": 28,
+      "best_fitness": 0.8095238095238094,
+      "mean_fitness": 0.625,
+      "diversity_index": 0.28138528138528146,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6805555555555556
+    },
+    {
+      "island_id": 0,
+      "generation": 29,
+      "best_fitness": 0.8205128205128205,
+      "mean_fitness": 0.5752442002442003,
+      "diversity_index": 0.3152958152958152,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7348484848484849
+    },
+    {
+      "island_id": 1,
+      "generation": 0,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.5509259259259258,
+      "diversity_index": 0.87704315886134,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 4,
+        "A2": 1,
+        "A3": 3,
+        "A4": 1,
+        "A5": 1,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.14285714285714285
+    },
+    {
+      "island_id": 1,
+      "generation": 1,
+      "best_fitness": 0.9523809523809523,
+      "mean_fitness": 0.5376984126984127,
+      "diversity_index": 0.7903122130394851,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 7,
+        "A2": 0,
+        "A3": 2,
+        "A4": 0,
+        "A5": 1,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.2619047619047619
+    },
+    {
+      "island_id": 1,
+      "generation": 2,
+      "best_fitness": 0.8571428571428573,
+      "mean_fitness": 0.537202380952381,
+      "diversity_index": 0.6255673619309982,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 10,
+        "A2": 0,
+        "A3": 1,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.4166666666666667
+    },
+    {
+      "island_id": 1,
+      "generation": 3,
+      "best_fitness": 0.7500000000000001,
+      "mean_fitness": 0.515625,
+      "diversity_index": 0.36183261183261195,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.3333333333333333
+    },
+    {
+      "island_id": 1,
+      "generation": 4,
+      "best_fitness": 0.875,
+      "mean_fitness": 0.5833333333333334,
+      "diversity_index": 0.24891774891774918,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.34782608695652173
+    },
+    {
+      "island_id": 1,
+      "generation": 5,
+      "best_fitness": 0.638888888888889,
+      "mean_fitness": 0.46990740740740744,
+      "diversity_index": 0.16883116883116894,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.40384615384615385
+    },
+    {
+      "island_id": 1,
+      "generation": 6,
+      "best_fitness": 0.696969696969697,
+      "mean_fitness": 0.5303030303030304,
+      "diversity_index": 0.21320346320346328,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.3333333333333333
+    },
+    {
+      "island_id": 1,
+      "generation": 7,
+      "best_fitness": 0.6666666666666667,
+      "mean_fitness": 0.44612794612794615,
+      "diversity_index": 0.22402597402597413,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.2828282828282828
+    },
+    {
+      "island_id": 1,
+      "generation": 8,
+      "best_fitness": 0.8611111111111112,
+      "mean_fitness": 0.5162037037037037,
+      "diversity_index": 0.270923520923521,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.28703703703703703
+    },
+    {
+      "island_id": 1,
+      "generation": 9,
+      "best_fitness": 0.6944444444444443,
+      "mean_fitness": 0.5254629629629629,
+      "diversity_index": 0.13203463203463203,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 12,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.42592592592592593
+    },
+    {
+      "island_id": 1,
+      "generation": 10,
+      "best_fitness": 0.9444444444444443,
+      "mean_fitness": 0.6203703703703701,
+      "diversity_index": 0.6557326511871963,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 7,
+        "A2": 0,
+        "A3": 1,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.5076923076923077
+    },
+    {
+      "island_id": 1,
+      "generation": 11,
+      "best_fitness": 0.9,
+      "mean_fitness": 0.6240740740740741,
+      "diversity_index": 0.6394988849534303,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 3,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6260162601626016
+    },
+    {
+      "island_id": 1,
+      "generation": 12,
+      "best_fitness": 0.8888888888888888,
+      "mean_fitness": 0.6119528619528619,
+      "diversity_index": 0.5967401285583103,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6825396825396826
+    },
+    {
+      "island_id": 1,
+      "generation": 13,
+      "best_fitness": 0.7777777777777778,
+      "mean_fitness": 0.6458333333333334,
+      "diversity_index": 0.5650072150072152,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6216216216216216
+    },
+    {
+      "island_id": 1,
+      "generation": 14,
+      "best_fitness": 0.7777777777777778,
+      "mean_fitness": 0.638888888888889,
+      "diversity_index": 0.561038961038961,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6846846846846847
+    },
+    {
+      "island_id": 1,
+      "generation": 15,
+      "best_fitness": 0.8205128205128205,
+      "mean_fitness": 0.6816239316239318,
+      "diversity_index": 0.36183261183261184,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7076023391812866
+    },
+    {
+      "island_id": 1,
+      "generation": 16,
+      "best_fitness": 0.9230769230769229,
+      "mean_fitness": 0.6880341880341879,
+      "diversity_index": 0.3928571428571429,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7708333333333334
+    },
+    {
+      "island_id": 1,
+      "generation": 17,
+      "best_fitness": 0.9230769230769231,
+      "mean_fitness": 0.6773504273504275,
+      "diversity_index": 0.27597402597402615,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7083333333333334
+    },
+    {
+      "island_id": 1,
+      "generation": 18,
+      "best_fitness": 0.8461538461538461,
+      "mean_fitness": 0.69017094017094,
+      "diversity_index": 0.16125541125541126,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8541666666666666
+    },
+    {
+      "island_id": 1,
+      "generation": 19,
+      "best_fitness": 0.9487179487179488,
+      "mean_fitness": 0.6987179487179488,
+      "diversity_index": 0.21464646464646472,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.803921568627451
+    },
+    {
+      "island_id": 1,
+      "generation": 20,
+      "best_fitness": 0.7692307692307693,
+      "mean_fitness": 0.6437728937728938,
+      "diversity_index": 0.17640692640692648,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6349206349206349
+    },
+    {
+      "island_id": 1,
+      "generation": 21,
+      "best_fitness": 0.761904761904762,
+      "mean_fitness": 0.6517857142857143,
+      "diversity_index": 0.2467532467532469,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7361111111111112
+    },
+    {
+      "island_id": 1,
+      "generation": 22,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.6964285714285715,
+      "diversity_index": 0.3055555555555557,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7569444444444444
+    },
+    {
+      "island_id": 1,
+      "generation": 23,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.6488095238095238,
+      "diversity_index": 0.2882395382395383,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7986111111111112
+    },
+    {
+      "island_id": 1,
+      "generation": 24,
+      "best_fitness": 0.7857142857142856,
+      "mean_fitness": 0.626984126984127,
+      "diversity_index": 0.3603896103896104,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7291666666666666
+    },
+    {
+      "island_id": 1,
+      "generation": 25,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.6428571428571429,
+      "diversity_index": 0.526839826839827,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7361111111111112
+    },
+    {
+      "island_id": 1,
+      "generation": 26,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.5857753357753358,
+      "diversity_index": 0.39776334776334776,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7709923664122137
+    },
+    {
+      "island_id": 1,
+      "generation": 27,
+      "best_fitness": 0.880952380952381,
+      "mean_fitness": 0.6805555555555555,
+      "diversity_index": 0.31854256854256835,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8541666666666666
+    },
+    {
+      "island_id": 1,
+      "generation": 28,
+      "best_fitness": 0.8809523809523808,
+      "mean_fitness": 0.6726190476190476,
+      "diversity_index": 0.3600288600288599,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7916666666666666
+    },
+    {
+      "island_id": 1,
+      "generation": 29,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.6964285714285715,
+      "diversity_index": 0.26046176046176056,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8680555555555556
+    },
+    {
+      "island_id": 2,
+      "generation": 0,
+      "best_fitness": 0.9444444444444445,
+      "mean_fitness": 0.46574074074074073,
+      "diversity_index": 0.8584022038567485,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 2,
+        "A2": 3,
+        "A3": 2,
+        "A4": 2,
+        "A5": 0,
+        "A6": 2,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.47619047619047616
+    },
+    {
+      "island_id": 2,
+      "generation": 1,
+      "best_fitness": 0.7222222222222222,
+      "mean_fitness": 0.4305555555555555,
+      "diversity_index": 0.7417880099698277,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 2,
+        "A2": 2,
+        "A3": 3,
+        "A4": 3,
+        "A5": 0,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7222222222222222
+    },
+    {
+      "island_id": 2,
+      "generation": 2,
+      "best_fitness": 0.857142857142857,
+      "mean_fitness": 0.48958333333333326,
+      "diversity_index": 0.6114128295946475,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 0,
+        "A2": 2,
+        "A3": 4,
+        "A4": 1,
+        "A5": 0,
+        "A6": 4,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.5555555555555556
+    },
+    {
+      "island_id": 2,
+      "generation": 3,
+      "best_fitness": 0.9583333333333333,
+      "mean_fitness": 0.532986111111111,
+      "diversity_index": 0.5098648825921555,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 1,
+        "A2": 1,
+        "A3": 5,
+        "A4": 0,
+        "A5": 0,
+        "A6": 5,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.5333333333333333
+    },
+    {
+      "island_id": 2,
+      "generation": 4,
+      "best_fitness": 0.9047619047619048,
+      "mean_fitness": 0.5605158730158729,
+      "diversity_index": 0.4737373737373739,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 3,
+        "A2": 0,
+        "A3": 4,
+        "A4": 1,
+        "A5": 0,
+        "A6": 1,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.3584905660377358
+    },
+    {
+      "island_id": 2,
+      "generation": 5,
+      "best_fitness": 0.7222222222222223,
+      "mean_fitness": 0.5625,
+      "diversity_index": 0.45778564869473976,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 4,
+        "A2": 0,
+        "A3": 6,
+        "A4": 2,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.625
+    },
+    {
+      "island_id": 2,
+      "generation": 6,
+      "best_fitness": 0.7777777777777777,
+      "mean_fitness": 0.5787037037037037,
+      "diversity_index": 0.3272005772005773,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 2,
+        "A2": 1,
+        "A3": 9,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.625
+    },
+    {
+      "island_id": 2,
+      "generation": 7,
+      "best_fitness": 0.8055555555555555,
+      "mean_fitness": 0.5503917378917378,
+      "diversity_index": 0.47864357864357865,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 6,
+        "A2": 1,
+        "A3": 5,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7045454545454546
+    },
+    {
+      "island_id": 2,
+      "generation": 8,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.626068376068376,
+      "diversity_index": 0.3863636363636364,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 4,
+        "A2": 1,
+        "A3": 7,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7777777777777778
+    },
+    {
+      "island_id": 2,
+      "generation": 9,
+      "best_fitness": 0.8717948717948717,
+      "mean_fitness": 0.6880341880341881,
+      "diversity_index": 0.4393939393939394,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 4,
+        "A2": 0,
+        "A3": 7,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8402777777777778
+    },
+    {
+      "island_id": 2,
+      "generation": 10,
+      "best_fitness": 0.9230769230769229,
+      "mean_fitness": 0.673076923076923,
+      "diversity_index": 0.3178210678210678,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 0,
+        "A2": 1,
+        "A3": 9,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8541666666666666
+    },
+    {
+      "island_id": 2,
+      "generation": 11,
+      "best_fitness": 0.8461538461538461,
+      "mean_fitness": 0.6027421652421652,
+      "diversity_index": 0.39069264069264076,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 2,
+        "A2": 1,
+        "A3": 9,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7878787878787878
+    },
+    {
+      "island_id": 2,
+      "generation": 12,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.6266788766788767,
+      "diversity_index": 0.4367965367965369,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 1,
+        "A2": 2,
+        "A3": 8,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8194444444444444
+    },
+    {
+      "island_id": 2,
+      "generation": 13,
+      "best_fitness": 0.9230769230769231,
+      "mean_fitness": 0.5734890109890111,
+      "diversity_index": 0.37251082251082257,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 4,
+        "A2": 1,
+        "A3": 5,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7424242424242424
+    },
+    {
+      "island_id": 2,
+      "generation": 14,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.615079365079365,
+      "diversity_index": 0.4173881673881673,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 4,
+        "A2": 0,
+        "A3": 7,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7666666666666667
+    },
+    {
+      "island_id": 2,
+      "generation": 15,
+      "best_fitness": 0.8333333333333331,
+      "mean_fitness": 0.623015873015873,
+      "diversity_index": 0.5067033976124886,
+      "archetype_histogram": {
+        "A0": 3,
+        "A1": 1,
+        "A2": 0,
+        "A3": 8,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.68
+    },
+    {
+      "island_id": 2,
+      "generation": 16,
+      "best_fitness": 0.8095238095238094,
+      "mean_fitness": 0.630952380952381,
+      "diversity_index": 0.39718614718614725,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 1,
+        "A2": 0,
+        "A3": 8,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.5833333333333334
+    },
+    {
+      "island_id": 2,
+      "generation": 17,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.5932539682539683,
+      "diversity_index": 0.3333333333333332,
+      "archetype_histogram": {
+        "A0": 3,
+        "A1": 0,
+        "A2": 0,
+        "A3": 9,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6111111111111112
+    },
+    {
+      "island_id": 2,
+      "generation": 18,
+      "best_fitness": 0.9285714285714286,
+      "mean_fitness": 0.6269841269841269,
+      "diversity_index": 0.4455266955266955,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 1,
+        "A2": 0,
+        "A3": 7,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6041666666666666
+    },
+    {
+      "island_id": 2,
+      "generation": 19,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.6111111111111112,
+      "diversity_index": 0.4751082251082252,
+      "archetype_histogram": {
+        "A0": 2,
+        "A1": 1,
+        "A2": 0,
+        "A3": 6,
+        "A4": 0,
+        "A5": 1,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.6938775510204082
+    },
+    {
+      "island_id": 2,
+      "generation": 20,
+      "best_fitness": 0.9523809523809523,
+      "mean_fitness": 0.6626984126984125,
+      "diversity_index": 0.6212580348943983,
+      "archetype_histogram": {
+        "A0": 3,
+        "A1": 0,
+        "A2": 1,
+        "A3": 5,
+        "A4": 0,
+        "A5": 1,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.8163265306122449
+    },
+    {
+      "island_id": 2,
+      "generation": 21,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.615079365079365,
+      "diversity_index": 0.5929227338318245,
+      "archetype_histogram": {
+        "A0": 6,
+        "A1": 0,
+        "A2": 3,
+        "A3": 2,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.6597222222222222
+    },
+    {
+      "island_id": 2,
+      "generation": 22,
+      "best_fitness": 0.9230769230769229,
+      "mean_fitness": 0.6920024420024419,
+      "diversity_index": 0.49025974025974045,
+      "archetype_histogram": {
+        "A0": 5,
+        "A1": 0,
+        "A2": 4,
+        "A3": 2,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.7708333333333334
+    },
+    {
+      "island_id": 2,
+      "generation": 23,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.6626984126984128,
+      "diversity_index": 0.4673750491932311,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 0,
+        "A2": 8,
+        "A3": 3,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7638888888888888
+    },
+    {
+      "island_id": 2,
+      "generation": 24,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.6805555555555554,
+      "diversity_index": 0.38982683982683974,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 9,
+        "A3": 1,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.8503401360544217
+    },
+    {
+      "island_id": 2,
+      "generation": 25,
+      "best_fitness": 0.761904761904762,
+      "mean_fitness": 0.6011904761904762,
+      "diversity_index": 0.2518037518037518,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 0,
+        "A2": 11,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6938775510204082
+    },
+    {
+      "island_id": 2,
+      "generation": 26,
+      "best_fitness": 0.9285714285714285,
+      "mean_fitness": 0.6587301587301587,
+      "diversity_index": 0.30230880230880236,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 0,
+        "A2": 8,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7891156462585034
+    },
+    {
+      "island_id": 2,
+      "generation": 27,
+      "best_fitness": 0.7857142857142856,
+      "mean_fitness": 0.6785714285714285,
+      "diversity_index": 0.09090909090909088,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 12,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7986111111111112
+    },
+    {
+      "island_id": 2,
+      "generation": 28,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.625,
+      "diversity_index": 0.09415584415584413,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 12,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.75
+    },
+    {
+      "island_id": 2,
+      "generation": 29,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.6269841269841271,
+      "diversity_index": 0.0,
+      "archetype_histogram": {
+        "A0": 0,
+        "A1": 0,
+        "A2": 12,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7986111111111112
+    },
+    {
+      "island_id": 3,
+      "generation": 0,
+      "best_fitness": 0.9333333333333332,
+      "mean_fitness": 0.42407407407407405,
+      "diversity_index": 0.8742883379247006,
+      "archetype_histogram": {
+        "A0": 5,
+        "A1": 2,
+        "A2": 1,
+        "A3": 0,
+        "A4": 1,
+        "A5": 2,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.3333333333333333
+    },
+    {
+      "island_id": 3,
+      "generation": 1,
+      "best_fitness": 0.8333333333333334,
+      "mean_fitness": 0.5079365079365079,
+      "diversity_index": 0.8158992522628881,
+      "archetype_histogram": {
+        "A0": 1,
+        "A1": 1,
+        "A2": 3,
+        "A3": 2,
+        "A4": 3,
+        "A5": 1,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6111111111111112
+    },
+    {
+      "island_id": 3,
+      "generation": 2,
+      "best_fitness": 0.9047619047619048,
+      "mean_fitness": 0.5198412698412699,
+      "diversity_index": 0.770215138396956,
+      "archetype_histogram": {
+        "A0": 5,
+        "A1": 1,
+        "A2": 1,
+        "A3": 1,
+        "A4": 3,
+        "A5": 0,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6111111111111112
+    },
+    {
+      "island_id": 3,
+      "generation": 3,
+      "best_fitness": 0.75,
+      "mean_fitness": 0.5717592592592592,
+      "diversity_index": 0.6792535747081199,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 0,
+        "A2": 1,
+        "A3": 4,
+        "A4": 3,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.3333333333333333
+    },
+    {
+      "island_id": 3,
+      "generation": 4,
+      "best_fitness": 0.9166666666666666,
+      "mean_fitness": 0.5639880952380952,
+      "diversity_index": 0.5479010888101797,
+      "archetype_histogram": {
+        "A0": 4,
+        "A1": 0,
+        "A2": 0,
+        "A3": 4,
+        "A4": 4,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.5
+    },
+    {
+      "island_id": 3,
+      "generation": 5,
+      "best_fitness": 0.7692307692307693,
+      "mean_fitness": 0.616631054131054,
+      "diversity_index": 0.5715663124754033,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 0,
+        "A2": 0,
+        "A3": 2,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6458333333333334
+    },
+    {
+      "island_id": 3,
+      "generation": 6,
+      "best_fitness": 0.8717948717948718,
+      "mean_fitness": 0.5605921855921856,
+      "diversity_index": 0.6083431719795355,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 1,
+        "A2": 1,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.6597222222222222
+    },
+    {
+      "island_id": 3,
+      "generation": 7,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.6607142857142856,
+      "diversity_index": 0.4562049062049063,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 0,
+        "A2": 0,
+        "A3": 1,
+        "A4": 2,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8402777777777778
+    },
+    {
+      "island_id": 3,
+      "generation": 8,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.6686507936507938,
+      "diversity_index": 0.44213564213564216,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 2,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8055555555555556
+    },
+    {
+      "island_id": 3,
+      "generation": 9,
+      "best_fitness": 0.8461538461538461,
+      "mean_fitness": 0.6263736263736265,
+      "diversity_index": 0.3789256198347108,
+      "archetype_histogram": {
+        "A0": 5,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 5,
+        "A5": 2,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8863636363636364
+    },
+    {
+      "island_id": 3,
+      "generation": 10,
+      "best_fitness": 0.857142857142857,
+      "mean_fitness": 0.613095238095238,
+      "diversity_index": 0.4264790764790764,
+      "archetype_histogram": {
+        "A0": 7,
+        "A1": 0,
+        "A2": 0,
+        "A3": 1,
+        "A4": 4,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7847222222222222
+    },
+    {
+      "island_id": 3,
+      "generation": 11,
+      "best_fitness": 0.8974358974358976,
+      "mean_fitness": 0.5938644688644689,
+      "diversity_index": 0.4407582316673227,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 1,
+        "A2": 0,
+        "A3": 1,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7727272727272727
+    },
+    {
+      "island_id": 3,
+      "generation": 12,
+      "best_fitness": 0.8809523809523808,
+      "mean_fitness": 0.6587301587301587,
+      "diversity_index": 0.47287157287157305,
+      "archetype_histogram": {
+        "A0": 8,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 2,
+        "A5": 0,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.8680555555555556
+    },
+    {
+      "island_id": 3,
+      "generation": 13,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.6686507936507936,
+      "diversity_index": 0.31565656565656564,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 0,
+        "A2": 0,
+        "A3": 1,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.875
+    },
+    {
+      "island_id": 3,
+      "generation": 14,
+      "best_fitness": 0.880952380952381,
+      "mean_fitness": 0.6884920634920636,
+      "diversity_index": 0.2456709956709958,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.8466666666666667
+    },
+    {
+      "island_id": 3,
+      "generation": 15,
+      "best_fitness": 0.7857142857142857,
+      "mean_fitness": 0.6170634920634922,
+      "diversity_index": 0.41303948576675864,
+      "archetype_histogram": {
+        "A0": 7,
+        "A1": 1,
+        "A2": 0,
+        "A3": 1,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 3
+      },
+      "hof_baseline_winrate": 0.6133333333333333
+    },
+    {
+      "island_id": 3,
+      "generation": 16,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.619047619047619,
+      "diversity_index": 0.4590187590187592,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 2
+      },
+      "hof_baseline_winrate": 0.6597222222222222
+    },
+    {
+      "island_id": 3,
+      "generation": 17,
+      "best_fitness": 0.9047619047619049,
+      "mean_fitness": 0.5992063492063493,
+      "diversity_index": 0.3423520923520924,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 1,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7006802721088435
+    },
+    {
+      "island_id": 3,
+      "generation": 18,
+      "best_fitness": 0.9047619047619049,
+      "mean_fitness": 0.615079365079365,
+      "diversity_index": 0.4312409812409813,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7278911564625851
+    },
+    {
+      "island_id": 3,
+      "generation": 19,
+      "best_fitness": 0.8571428571428571,
+      "mean_fitness": 0.605006105006105,
+      "diversity_index": 0.21645021645021656,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7111111111111111
+    },
+    {
+      "island_id": 3,
+      "generation": 20,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.6582722832722833,
+      "diversity_index": 0.22294372294372305,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.837037037037037
+    },
+    {
+      "island_id": 3,
+      "generation": 21,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.7261904761904763,
+      "diversity_index": 0.0476190476190476,
+      "archetype_histogram": {
+        "A0": 12,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7777777777777778
+    },
+    {
+      "island_id": 3,
+      "generation": 22,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.6944444444444445,
+      "diversity_index": 0.0476190476190476,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 0,
+        "A3": 1,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.8027210884353742
+    },
+    {
+      "island_id": 3,
+      "generation": 23,
+      "best_fitness": 0.8095238095238094,
+      "mean_fitness": 0.6706349206349206,
+      "diversity_index": 0.17640692640692648,
+      "archetype_histogram": {
+        "A0": 9,
+        "A1": 0,
+        "A2": 0,
+        "A3": 2,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7482993197278912
+    },
+    {
+      "island_id": 3,
+      "generation": 24,
+      "best_fitness": 0.857142857142857,
+      "mean_fitness": 0.6527777777777777,
+      "diversity_index": 0.17640692640692648,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 0,
+        "A2": 0,
+        "A3": 2,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7482993197278912
+    },
+    {
+      "island_id": 3,
+      "generation": 25,
+      "best_fitness": 0.8333333333333333,
+      "mean_fitness": 0.6646825396825397,
+      "diversity_index": 0.30699855699855694,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.673469387755102
+    },
+    {
+      "island_id": 3,
+      "generation": 26,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.6666666666666666,
+      "diversity_index": 0.3398268398268399,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.6527777777777778
+    },
+    {
+      "island_id": 3,
+      "generation": 27,
+      "best_fitness": 0.8095238095238094,
+      "mean_fitness": 0.6805555555555555,
+      "diversity_index": 0.23088023088023102,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 0,
+        "A3": 0,
+        "A4": 1,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7847222222222222
+    },
+    {
+      "island_id": 3,
+      "generation": 28,
+      "best_fitness": 0.8095238095238095,
+      "mean_fitness": 0.6567460317460316,
+      "diversity_index": 0.19696969696969707,
+      "archetype_histogram": {
+        "A0": 11,
+        "A1": 0,
+        "A2": 1,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 0
+      },
+      "hof_baseline_winrate": 0.7152777777777778
+    },
+    {
+      "island_id": 3,
+      "generation": 29,
+      "best_fitness": 0.857142857142857,
+      "mean_fitness": 0.6091269841269841,
+      "diversity_index": 0.2943722943722945,
+      "archetype_histogram": {
+        "A0": 10,
+        "A1": 0,
+        "A2": 1,
+        "A3": 0,
+        "A4": 0,
+        "A5": 0,
+        "A6": 0,
+        "A7": 1
+      },
+      "hof_baseline_winrate": 0.6388888888888888
+    }
+  ],
+  "intransitivity": {
+    "step": 10,
+    "triplets_checked": 0,
+    "triplets_skipped_cache_miss": 4,
+    "triplets_rps": 0,
+    "examples": []
+  }
+}

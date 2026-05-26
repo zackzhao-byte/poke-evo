@@ -1,0 +1,273 @@
+>battle-gen3ou-25597
+|init|battle
+|title|pokeevo-a-5d0df3de vs. pokeevo-b-5d0df3de
+|j|☆pokeevo-a-5d0df3de
+|j|☆pokeevo-b-5d0df3de
+|gametype|singles
+|player|p1|pokeevo-a-5d0df3de|2|
+|player|p2|pokeevo-b-5d0df3de|170|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Magneton|Magneton|242/242
+|switch|p2a: Aerodactyl|Aerodactyl, M|100/100
+|turn|1
+|
+|move|p2a: Aerodactyl|Swift|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|215/242
+|move|p1a: Magneton|Shock Wave|p2a: Aerodactyl
+|-supereffective|p2a: Aerodactyl
+|-damage|p2a: Aerodactyl|0 fnt
+|faint|p2a: Aerodactyl
+|
+|switch|p2a: Dugtrio|Dugtrio, M|100/100
+|
+|upkeep
+|turn|2
+|
+|move|p2a: Dugtrio|Dig||[still]
+|-prepare|p2a: Dugtrio|Dig
+|move|p1a: Magneton|Swift|p2a: Dugtrio|[miss]
+|-miss|p1a: Magneton|p2a: Dugtrio
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Dugtrio|Dig|p1a: Magneton|[from] lockedmove
+|-supereffective|p1a: Magneton
+|-damage|p1a: Magneton|0 fnt
+|faint|p1a: Magneton
+|
+|switch|p1a: Breloom|Breloom, F|262/262
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Dugtrio|Dig||[still]
+|-prepare|p2a: Dugtrio|Dig
+|move|p1a: Breloom|Hyper Beam|p2a: Dugtrio|[miss]
+|-miss|p1a: Breloom|p2a: Dugtrio
+|
+|upkeep
+|turn|5
+|
+|move|p2a: Dugtrio|Dig|p1a: Breloom|[from] lockedmove
+|-resisted|p1a: Breloom
+|-crit|p1a: Breloom
+|-damage|p1a: Breloom|195/262
+|move|p1a: Breloom|Hyper Beam|p2a: Dugtrio
+|-crit|p2a: Dugtrio
+|-damage|p2a: Dugtrio|0 fnt
+|-mustrecharge|p1a: Breloom
+|faint|p2a: Dugtrio
+|
+|switch|p2a: Salamence|Salamence, F|100/100
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Breloom|atk|1
+|
+|upkeep
+|turn|6
+|
+|cant|p1a: Breloom|recharge
+|move|p2a: Salamence|Flamethrower|p1a: Breloom
+|-supereffective|p1a: Breloom
+|-damage|p1a: Breloom|0 fnt
+|faint|p1a: Breloom
+|
+|switch|p1a: Aerodactyl|Aerodactyl, F|364/364
+|
+|upkeep
+|turn|7
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Salamence|[miss]
+|-miss|p1a: Aerodactyl|p2a: Salamence
+|move|p2a: Salamence|Hyper Beam|p1a: Aerodactyl
+|-resisted|p1a: Aerodactyl
+|-damage|p1a: Aerodactyl|214/364
+|-mustrecharge|p2a: Salamence
+|
+|upkeep
+|turn|8
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Salamence
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|42/100
+|cant|p2a: Salamence|recharge
+|
+|upkeep
+|turn|9
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Salamence
+|-supereffective|p2a: Salamence
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|
+|switch|p2a: Metagross|Metagross|100/100
+|
+|upkeep
+|turn|10
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Metagross
+|-resisted|p2a: Metagross
+|-damage|p2a: Metagross|91/100
+|move|p2a: Metagross|Take Down|p1a: Aerodactyl
+|-resisted|p1a: Aerodactyl
+|-damage|p1a: Aerodactyl|148/364
+|-damage|p2a: Metagross|86/100|[from] Recoil|[of] p1a: Aerodactyl
+|
+|upkeep
+|turn|11
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Metagross|[miss]
+|-miss|p1a: Aerodactyl|p2a: Metagross
+|move|p2a: Metagross|Take Down|p1a: Aerodactyl
+|-resisted|p1a: Aerodactyl
+|-damage|p1a: Aerodactyl|80/364
+|-damage|p2a: Metagross|82/100|[from] Recoil|[of] p1a: Aerodactyl
+|
+|upkeep
+|turn|12
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Metagross
+|-resisted|p2a: Metagross
+|-damage|p2a: Metagross|72/100
+|move|p2a: Metagross|Take Down|p1a: Aerodactyl
+|-resisted|p1a: Aerodactyl
+|-damage|p1a: Aerodactyl|7/364
+|-damage|p2a: Metagross|67/100|[from] Recoil|[of] p1a: Aerodactyl
+|
+|upkeep
+|turn|13
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Metagross
+|-resisted|p2a: Metagross
+|-damage|p2a: Metagross|57/100
+|cant|p2a: Metagross|flinch
+|
+|upkeep
+|turn|14
+|
+|move|p1a: Aerodactyl|Rock Slide|p2a: Metagross
+|-resisted|p2a: Metagross
+|-crit|p2a: Metagross
+|-damage|p2a: Metagross|35/100
+|move|p2a: Metagross|Take Down|p1a: Aerodactyl
+|-resisted|p1a: Aerodactyl
+|-damage|p1a: Aerodactyl|0 fnt
+|-damage|p2a: Metagross|35/100|[from] Recoil|[of] p1a: Aerodactyl
+|faint|p1a: Aerodactyl
+|
+|switch|p1a: Kingdra|Kingdra, F|292/292
+|
+|upkeep
+|turn|15
+|
+|move|p1a: Kingdra|Surf|p2a: Metagross
+|-crit|p2a: Metagross
+|-damage|p2a: Metagross|0 fnt
+|faint|p2a: Metagross
+|
+|switch|p2a: Blissey|Blissey, F|100/100
+|
+|upkeep
+|turn|16
+|
+|move|p1a: Kingdra|Facade|p2a: Blissey
+|-crit|p2a: Blissey
+|-damage|p2a: Blissey|62/100
+|move|p2a: Blissey|Blizzard|p1a: Kingdra
+|-damage|p1a: Kingdra|214/292
+|
+|upkeep
+|turn|17
+|
+|move|p1a: Kingdra|Facade|p2a: Blissey
+|-damage|p2a: Blissey|43/100
+|move|p2a: Blissey|Blizzard|p1a: Kingdra|[miss]
+|-miss|p2a: Blissey|p1a: Kingdra
+|
+|upkeep
+|turn|18
+|
+|move|p1a: Kingdra|Facade|p2a: Blissey
+|-damage|p2a: Blissey|24/100
+|move|p2a: Blissey|Blizzard|p1a: Kingdra
+|-damage|p1a: Kingdra|130/292
+|
+|-enditem|p2a: Blissey|Liechi Berry|[eat]
+|-boost|p2a: Blissey|atk|1|[from] item: Liechi Berry
+|upkeep
+|turn|19
+|
+|move|p1a: Kingdra|Facade|p2a: Blissey
+|-damage|p2a: Blissey|4/100
+|move|p2a: Blissey|Blizzard|p1a: Kingdra
+|-damage|p1a: Kingdra|46/292
+|
+|upkeep
+|turn|20
+|
+|move|p1a: Kingdra|Facade|p2a: Blissey
+|-damage|p2a: Blissey|0 fnt
+|faint|p2a: Blissey
+|
+|switch|p2a: Milotic|Milotic, M|100/100
+|
+|upkeep
+|turn|21
+|
+|move|p1a: Kingdra|Facade|p2a: Milotic
+|-damage|p2a: Milotic|82/100
+|move|p2a: Milotic|Twister|p1a: Kingdra
+|-supereffective|p1a: Kingdra
+|-damage|p1a: Kingdra|0 fnt
+|faint|p1a: Kingdra
+|
+|switch|p1a: Salamence|Salamence, F|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Milotic|atk|1
+|
+|upkeep
+|turn|22
+|
+|move|p1a: Salamence|Hyper Beam|p2a: Milotic
+|-damage|p2a: Milotic|29/100
+|-mustrecharge|p1a: Salamence
+|move|p2a: Milotic|Twister|p1a: Salamence
+|-supereffective|p1a: Salamence
+|-damage|p1a: Salamence|298/394
+|
+|upkeep
+|turn|23
+|
+|cant|p1a: Salamence|recharge
+|move|p2a: Milotic|Twister|p1a: Salamence
+|-supereffective|p1a: Salamence
+|-damage|p1a: Salamence|200/394
+|
+|upkeep
+|turn|24
+|
+|move|p1a: Salamence|Hyper Beam|p2a: Milotic
+|-damage|p2a: Milotic|0 fnt
+|-mustrecharge|p1a: Salamence
+|faint|p2a: Milotic
+|
+|win|pokeevo-a-5d0df3de
+|deinit

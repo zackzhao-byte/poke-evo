@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokeevo"
+version = "0.1.0"
+description = "Multi-island competitive co-evolutionary GA for Pokémon team optimization"
+requires-python = ">=3.11"
+dependencies = [
+    "poke-env>=0.8",
+    "numpy>=1.26",
+    "orjson>=3.9",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "hypothesis>=6.0"]
+
+[tool.setuptools.packages.find]
+include = ["pokeevo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration'"
+markers = [
+    "integration: requires vendor/pokemon-showdown installed and running",
+]

@@ -1,0 +1,1496 @@
+{
+  "island_id": 2,
+  "generation": 23,
+  "individuals": [
+    {
+      "genome": {
+        "genome_hash": "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "encoded": "W1siZ2VuZ2FyIixbImJyaWNrYnJlYWsiLCJsaWNrIiwic2x1ZGdlYm9tYiIsInRodW5kZXJib2x0Il0sInRoaWNrY2x1YiIsImJ1bGt5X3BoeXNpY2FsIl0sWyJtZXRhZ3Jvc3MiLFsiYWdpbGl0eSIsImN1dCIsInNsdWRnZWJvbWIiLCJ0YWtlZG93biJdLCJzY29wZWxlbnMiLCJwaHlzaWNhbF93YWxsIl0sWyJtaWxvdGljIixbImh5ZHJvcHVtcCIsImxpZ2h0c2NyZWVuIiwicHJvdGVjdCIsInJldHVybiJdLCJzaWx2ZXJwb3dkZXIiLCJzcGVjaWFsX3RhbmsiXSxbInJlZ2ljZSIsWyJkb3VibGVlZGdlIiwiaWNlYmVhbSIsInBzeWNodXAiLCJ0aHVuZGVyIl0sInNhbGFjYmVycnkiLCJwaHlzaWNhbF90YW5rIl0sWyJoYXJpeWFtYSIsWyJyZXN0Iiwicm9ja3NsaWRlIiwic2xlZXB0YWxrIiwidml0YWx0aHJvdyJdLCJteXN0aWN3YXRlciIsImJ1bGt5X3BoeXNpY2FsIl0sWyJyYWlrb3UiLFsiYm9keXNsYW0iLCJyb2FyIiwic3dpZnQiLCJ0aHVuZGVyIl0sImtpbmdzcm9jayIsIm1peGVkX3N3ZWVwZXIiXV0="
+      },
+      "fitness": 0.7380952380952381,
+      "win_rate": 0.7380952380952381,
+      "opponent_hashes": [
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 3,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 1,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 2,
+        "01318f4f4294355d908ad5355616b7430ea4404a": 1,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 2,
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a": 1,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 2,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 3,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 2,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 2
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "encoded": "W1sicmFpa291IixbImJvZHlzbGFtIiwiZnJ1c3RyYXRpb24iLCJyZXR1cm4iLCJ0aHVuZGVyIl0sImtpbmdzcm9jayIsIm1peGVkX3N3ZWVwZXIiXSxbImhhcml5YW1hIixbInJlc3QiLCJyb2Nrc2xpZGUiLCJzbGVlcHRhbGsiLCJ2aXRhbHRocm93Il0sIm15c3RpY3dhdGVyIiwiYnVsa3lfcGh5c2ljYWwiXSxbIm1pbG90aWMiLFsiaGlkZGVucG93ZXIiLCJoeXBlcmJlYW0iLCJzZWNyZXRwb3dlciIsInN1cmYiXSwidHdpc3RlZHNwb29uIiwicGh5c2ljYWxfdGFuayJdLFsicmVnaWNlIixbImRvdWJsZWVkZ2UiLCJpY2ViZWFtIiwicHN5Y2h1cCIsInRodW5kZXIiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbImpvbHRlb24iLFsiY3Vyc2UiLCJyb2FyIiwidGFrZWRvd24iLCJ0aHVuZGVyYm9sdCJdLCJuZXZlcm1lbHRpY2UiLCJidWxreV9waHlzaWNhbCJdLFsibWV0YWdyb3NzIixbImFnaWxpdHkiLCJjb25mdXNpb24iLCJjdXQiLCJzbHVkZ2Vib21iIl0sInNjb3BlbGVucyIsInBoeXNpY2FsX3dhbGwiXV0="
+      },
+      "fitness": 0.6666666666666667,
+      "win_rate": 0.6666666666666667,
+      "opponent_hashes": [
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "01318f4f4294355d908ad5355616b7430ea4404a": 2,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 1,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 0,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 3,
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 3,
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 1,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 0,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 0
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+        "encoded": "W1sicmFpa291IixbImJvZHlzbGFtIiwicm9hciIsInN3aWZ0IiwidGh1bmRlciJdLCJraW5nc3JvY2siLCJtaXhlZF9zd2VlcGVyIl0sWyJtb2x0cmVzIixbImFlcmlhbGFjZSIsImZpcmVzcGluIiwiZmxhbWV0aHJvd2VyIiwiZnJ1c3RyYXRpb24iXSwicXVpY2tjbGF3IiwibWl4ZWRfc3dlZXBlciJdLFsibWV0YWdyb3NzIixbImFnaWxpdHkiLCJtZXRlb3JtYXNoIiwic2x1ZGdlYm9tYiIsInRha2Vkb3duIl0sInNvZnRzYW5kIiwicGh5c2ljYWxfd2FsbCJdLFsicmVnaWNlIixbImRvdWJsZWVkZ2UiLCJpY2ViZWFtIiwicHN5Y2h1cCIsInRodW5kZXIiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbImdlbmdhciIsWyJsaWNrIiwibWVhbmxvb2siLCJzbHVkZ2Vib21iIiwidGh1bmRlcmJvbHQiXSwidGhpY2tjbHViIiwiYnVsa3lfcGh5c2ljYWwiXSxbIm1pbG90aWMiLFsiZmFjYWRlIiwiaHlkcm9wdW1wIiwibGlnaHRzY3JlZW4iLCJwcm90ZWN0Il0sInNpbHZlcnBvd2RlciIsInNwZWNpYWxfdGFuayJdXQ=="
+      },
+      "fitness": 0.6666666666666666,
+      "win_rate": 0.6666666666666666,
+      "opponent_hashes": [
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "12217c7990ec10b275a09110c91de59a67f8a210",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 1,
+        "12217c7990ec10b275a09110c91de59a67f8a210": 2,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 2,
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874": 1,
+        "01318f4f4294355d908ad5355616b7430ea4404a": 2,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 1,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 1,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 0
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "encoded": "W1siZ2VuZ2FyIixbImxpY2siLCJtZWFubG9vayIsInNsdWRnZWJvbWIiLCJ0aHVuZGVyYm9sdCJdLCJ0aGlja2NsdWIiLCJidWxreV9waHlzaWNhbCJdLFsicmFpa291IixbImJvZHlzbGFtIiwicmV0dXJuIiwicm9hciIsInRodW5kZXIiXSwic2lsdmVycG93ZGVyIiwibWl4ZWRfc3dlZXBlciJdLFsibWlsb3RpYyIsWyJoeWRyb3B1bXAiLCJsaWdodHNjcmVlbiIsInByb3RlY3QiLCJzd2lmdCJdLCJzaWx2ZXJwb3dkZXIiLCJzcGVjaWFsX3RhbmsiXSxbInJlZ2ljZSIsWyJkb3VibGVlZGdlIiwiaWNlYmVhbSIsInBzeWNodXAiLCJ0aHVuZGVyIl0sIndoaXRlaGVyYiIsInBoeXNpY2FsX3RhbmsiXSxbIm1vbHRyZXMiLFsiYWVyaWFsYWNlIiwiZmlyZXNwaW4iLCJmbGFtZXRocm93ZXIiLCJmcnVzdHJhdGlvbiJdLCJxdWlja2NsYXciLCJtaXhlZF9zd2VlcGVyIl0sWyJtZXRhZ3Jvc3MiLFsiYWdpbGl0eSIsIm1ldGVvcm1hc2giLCJzbHVkZ2Vib21iIiwidGFrZWRvd24iXSwic2NvcGVsZW5zIiwicGh5c2ljYWxfd2FsbCJdXQ=="
+      },
+      "fitness": 0.7380952380952381,
+      "win_rate": 0.7380952380952381,
+      "opponent_hashes": [
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "12217c7990ec10b275a09110c91de59a67f8a210",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 2,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 1,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 1,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 3,
+        "01318f4f4294355d908ad5355616b7430ea4404a": 3,
+        "12217c7990ec10b275a09110c91de59a67f8a210": 2,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 2,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 2,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 2,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 1
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "12217c7990ec10b275a09110c91de59a67f8a210",
+        "encoded": "W1siZ2VuZ2FyIixbImJyaWNrYnJlYWsiLCJsaWNrIiwic2x1ZGdlYm9tYiIsInRodW5kZXJib2x0Il0sInRoaWNrY2x1YiIsImJ1bGt5X3BoeXNpY2FsIl0sWyJtb2x0cmVzIixbImFlcmlhbGFjZSIsImFnaWxpdHkiLCJmcnVzdHJhdGlvbiIsImhlYXR3YXZlIl0sInF1aWNrY2xhdyIsIm1peGVkX3N3ZWVwZXIiXSxbInJlZ2ljZSIsWyJkb3VibGVlZGdlIiwiaWNlYmVhbSIsInBzeWNodXAiLCJ0aHVuZGVyIl0sInNoYXJwYmVhayIsInBoeXNpY2FsX3RhbmsiXSxbInJhaWtvdSIsWyJib2R5c2xhbSIsInJldHVybiIsInJvYXIiLCJ0aHVuZGVyIl0sImtpbmdzcm9jayIsIm1peGVkX3N3ZWVwZXIiXSxbIm1ldGFncm9zcyIsWyJhZ2lsaXR5IiwiY3V0Iiwic2x1ZGdlYm9tYiIsInRha2Vkb3duIl0sInNjb3BlbGVucyIsInBoeXNpY2FsX3dhbGwiXSxbIm1pbG90aWMiLFsiaHlkcm9wdW1wIiwibGlnaHRzY3JlZW4iLCJwcm90ZWN0IiwicmV0dXJuIl0sInNpbHZlcnBvd2RlciIsInNwZWNpYWxfdGFuayJdXQ=="
+      },
+      "fitness": 0.6666666666666667,
+      "win_rate": 0.6666666666666667,
+      "opponent_hashes": [
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "01318f4f4294355d908ad5355616b7430ea4404a": 3,
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 2,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 0,
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 2,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 2,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 0,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 2,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 2,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 2,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 1
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "encoded": "W1siY2hhcml6YXJkIixbImJyaWNrYnJlYWsiLCJjb3VudGVyIiwiY3V0Iiwib3ZlcmhlYXQiXSwic2FsYWNiZXJyeSIsIm1peGVkX3N3ZWVwZXIiXSxbInJlZ2lzdGVlbCIsWyJmcnVzdHJhdGlvbiIsInJvbGxvdXQiLCJzZWlzbWljdG9zcyIsInNob2Nrd2F2ZSJdLCJsZWZ0b3ZlcnMiLCJtaXhlZF9zd2VlcGVyIl0sWyJyYWlrb3UiLFsiYm9keXNsYW0iLCJyZXR1cm4iLCJyb2FyIiwidGh1bmRlciJdLCJraW5nc3JvY2siLCJtaXhlZF9zd2VlcGVyIl0sWyJyZWdpY2UiLFsiZG91YmxlZWRnZSIsImljZWJlYW0iLCJwc3ljaHVwIiwic2Vpc21pY3Rvc3MiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbIm1pbG90aWMiLFsiaHlkcm9wdW1wIiwibGlnaHRzY3JlZW4iLCJwcm90ZWN0IiwicmV0dXJuIl0sInNpbHZlcnBvd2RlciIsInNwZWNpYWxfdGFuayJdLFsiaGFyaXlhbWEiLFsicmVzdCIsInJvY2tzbGlkZSIsInNsZWVwdGFsayIsInZpdGFsdGhyb3ciXSwibXlzdGljd2F0ZXIiLCJidWxreV9waHlzaWNhbCJdXQ=="
+      },
+      "fitness": 0.642857142857143,
+      "win_rate": 0.642857142857143,
+      "opponent_hashes": [
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 1,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 1,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 1,
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 3,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 1,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 0,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 1,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 1
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "01318f4f4294355d908ad5355616b7430ea4404a",
+        "encoded": "W1siZ2VuZ2FyIixbImJyaWNrYnJlYWsiLCJmaXJlcHVuY2giLCJzbHVkZ2Vib21iIiwidGh1bmRlcmJvbHQiXSwiZHJhZ29uZmFuZyIsInNwZWNpYWxfdGFuayJdLFsicmVnaWNlIixbImRvdWJsZWVkZ2UiLCJpY2ViZWFtIiwicHN5Y2h1cCIsInRodW5kZXIiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbInNhbGFtZW5jZSIsWyJkcmFnb25icmVhdGgiLCJkcmFnb25jbGF3IiwibGVlciIsInJhaW5kYW5jZSJdLCJsaWVjaGliZXJyeSIsInNwZWNpYWxfdGFuayJdLFsibWlsb3RpYyIsWyJoeWRyb3B1bXAiLCJsaWdodHNjcmVlbiIsInByb3RlY3QiLCJyZXR1cm4iXSwic2lsdmVycG93ZGVyIiwic3BlY2lhbF90YW5rIl0sWyJqb2x0ZW9uIixbImJpdGUiLCJkaWciLCJtaW1pYyIsInRpY2tsZSJdLCJzcGVsbHRhZyIsIm1peGVkX3N3ZWVwZXIiXSxbImhhcml5YW1hIixbImZlaW50YXR0YWNrIiwicm9ja3NsaWRlIiwic2xlZXB0YWxrIiwidml0YWx0aHJvdyJdLCJteXN0aWN3YXRlciIsImJ1bGt5X3BoeXNpY2FsIl1d"
+      },
+      "fitness": 0.4523809523809524,
+      "win_rate": 0.4523809523809524,
+      "opponent_hashes": [
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "c9653130d4aba8b880122ba681f88c85018b7355": 0,
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874": 0,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 1,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 1,
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a": 0,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 1,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 0,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 2,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 0,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 2,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 3
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "encoded": "W1sicmVnaWNlIixbImRvdWJsZWVkZ2UiLCJpY2ViZWFtIiwicHN5Y2h1cCIsInRodW5kZXIiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbInJhaWtvdSIsWyJib2R5c2xhbSIsInJvYXIiLCJzd2lmdCIsInRodW5kZXIiXSwia2luZ3Nyb2NrIiwibWl4ZWRfc3dlZXBlciJdLFsiZ2VuZ2FyIixbImJyaWNrYnJlYWsiLCJsaWNrIiwic2x1ZGdlYm9tYiIsInRodW5kZXJib2x0Il0sInRoaWNrY2x1YiIsImJ1bGt5X3BoeXNpY2FsIl0sWyJjaGFyaXphcmQiLFsiYnJpY2ticmVhayIsImN1dCIsIm1lZ2FwdW5jaCIsIm92ZXJoZWF0Il0sInNhbGFjYmVycnkiLCJwaHlzaWNhbF9zd2VlcGVyIl0sWyJtaWxvdGljIixbImxpZ2h0c2NyZWVuIiwicHJvdGVjdCIsInJldHVybiIsInN1cmYiXSwic2lsdmVycG93ZGVyIiwic3BlY2lhbF90YW5rIl0sWyJyZWdpc3RlZWwiLFsiZnJ1c3RyYXRpb24iLCJyYWluZGFuY2UiLCJyb2xsb3V0Iiwic2Vpc21pY3Rvc3MiXSwibGVmdG92ZXJzIiwibWl4ZWRfc3dlZXBlciJdXQ=="
+      },
+      "fitness": 0.8095238095238095,
+      "win_rate": 0.8095238095238095,
+      "opponent_hashes": [
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "12217c7990ec10b275a09110c91de59a67f8a210",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "01318f4f4294355d908ad5355616b7430ea4404a": 2,
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874": 3,
+        "12217c7990ec10b275a09110c91de59a67f8a210": 2,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 1,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 3,
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 1,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 2,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 2,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 3
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "encoded": "W1sicmFpa291IixbImJvZHlzbGFtIiwicm9hciIsInN3aWZ0IiwidGh1bmRlciJdLCJraW5nc3JvY2siLCJtaXhlZF9zd2VlcGVyIl0sWyJyZWdpY2UiLFsiZG91YmxlZWRnZSIsImljZWJlYW0iLCJwc3ljaHVwIiwidGh1bmRlciJdLCJzYWxhY2JlcnJ5IiwicGh5c2ljYWxfdGFuayJdLFsibWlsb3RpYyIsWyJoeWRyb3B1bXAiLCJsaWdodHNjcmVlbiIsInByb3RlY3QiLCJyZXR1cm4iXSwic2lsdmVycG93ZGVyIiwic3BlY2lhbF90YW5rIl0sWyJtb2x0cmVzIixbImFlcmlhbGFjZSIsImFnaWxpdHkiLCJmbGFtZXRocm93ZXIiLCJmcnVzdHJhdGlvbiJdLCJxdWlja2NsYXciLCJtaXhlZF9zd2VlcGVyIl0sWyJnZW5nYXIiLFsiYnJpY2ticmVhayIsImxpY2siLCJzbHVkZ2Vib21iIiwidGh1bmRlcmJvbHQiXSwidGhpY2tjbHViIiwiYnVsa3lfcGh5c2ljYWwiXSxbIm1ldGFncm9zcyIsWyJhZ2lsaXR5IiwiY3V0Iiwic2x1ZGdlYm9tYiIsInRha2Vkb3duIl0sInNjb3BlbGVucyIsInBoeXNpY2FsX3dhbGwiXV0="
+      },
+      "fitness": 0.8095238095238095,
+      "win_rate": 0.8095238095238095,
+      "opponent_hashes": [
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "01318f4f4294355d908ad5355616b7430ea4404a": 3,
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 3,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 2,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 2,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 2,
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 3,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 2,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 2,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 1,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 2,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 3
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "encoded": "W1sibW9sdHJlcyIsWyJhZXJpYWxhY2UiLCJhZ2lsaXR5IiwiZmxhbWV0aHJvd2VyIiwiZnJ1c3RyYXRpb24iXSwiZHJhZ29uZmFuZyIsIm1peGVkX3N3ZWVwZXIiXSxbImdlbmdhciIsWyJicmlja2JyZWFrIiwibGljayIsInNsdWRnZWJvbWIiLCJ0aHVuZGVyYm9sdCJdLCJ0aGlja2NsdWIiLCJidWxreV9waHlzaWNhbCJdLFsicmVnaXN0ZWVsIixbImZydXN0cmF0aW9uIiwicmFpbmRhbmNlIiwicm9sbG91dCIsInNlaXNtaWN0b3NzIl0sImxlZnRvdmVycyIsIm1peGVkX3N3ZWVwZXIiXSxbInJhaWtvdSIsWyJyb2FyIiwic2FuZHN0b3JtIiwic3dpZnQiLCJ0aHVuZGVyIl0sImtpbmdzcm9jayIsIm1peGVkX3N3ZWVwZXIiXSxbImJsaXNzZXkiLFsiZHJlYW1lYXRlciIsImhhaWwiLCJpY3l3aW5kIiwibWVnYWtpY2siXSwiY2hvaWNlYmFuZCIsImJ1bGt5X3NwZWNpYWwiXSxbImNoYXJpemFyZCIsWyJicmlja2JyZWFrIiwiY3V0IiwibWVnYXB1bmNoIiwib3ZlcmhlYXQiXSwic2FsYWNiZXJyeSIsImJ1bGt5X3BoeXNpY2FsIl1d"
+      },
+      "fitness": 0.42857142857142855,
+      "win_rate": 0.42857142857142855,
+      "opponent_hashes": [
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "c9653130d4aba8b880122ba681f88c85018b7355",
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874": 2,
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a": 0,
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 1,
+        "c9653130d4aba8b880122ba681f88c85018b7355": 1,
+        "01318f4f4294355d908ad5355616b7430ea4404a": 1,
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 0,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 0,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 1,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 2,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 1,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 0
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "encoded": "W1sibWlsb3RpYyIsWyJoeWRyb3B1bXAiLCJsaWdodHNjcmVlbiIsInByb3RlY3QiLCJyZXR1cm4iXSwic2lsdmVycG93ZGVyIiwic3BlY2lhbF90YW5rIl0sWyJoYXJpeWFtYSIsWyJyZXN0Iiwicm9ja3NsaWRlIiwic2xlZXB0YWxrIiwidml0YWx0aHJvdyJdLCJteXN0aWN3YXRlciIsImJ1bGt5X3BoeXNpY2FsIl0sWyJtZXRhZ3Jvc3MiLFsiYWdpbGl0eSIsImN1dCIsInNsdWRnZWJvbWIiLCJ0YWtlZG93biJdLCJzY29wZWxlbnMiLCJwaHlzaWNhbF93YWxsIl0sWyJyZWdpY2UiLFsiZG91YmxlZWRnZSIsImljZWJlYW0iLCJwc3ljaHVwIiwidGh1bmRlciJdLCJzYWxhY2JlcnJ5IiwicGh5c2ljYWxfdGFuayJdLFsicmFpa291IixbImJvZHlzbGFtIiwicm9hciIsInN3aWZ0IiwidGh1bmRlciJdLCJraW5nc3JvY2siLCJtaXhlZF9zd2VlcGVyIl0sWyJnZW5nYXIiLFsiYnJpY2ticmVhayIsImxpY2siLCJzbHVkZ2Vib21iIiwidGh1bmRlcmJvbHQiXSwidGhpY2tjbHViIiwiYnVsa3lfcGh5c2ljYWwiXV0="
+      },
+      "fitness": 0.6904761904761905,
+      "win_rate": 0.6904761904761905,
+      "opponent_hashes": [
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "01318f4f4294355d908ad5355616b7430ea4404a",
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+        "ae12d20479de47b4f6f6853acd84ba60eb867902",
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 0,
+        "01318f4f4294355d908ad5355616b7430ea4404a": 1,
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 0,
+        "a2a3d3334d14a6415ef623a39b50204b6c8bd66a": 1,
+        "ae12d20479de47b4f6f6853acd84ba60eb867902": 3,
+        "3f22734fcc88cb61fe93c64a435ab143dc61f302": 3,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 1,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 3,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 2,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 3
+      }
+    },
+    {
+      "genome": {
+        "genome_hash": "c9653130d4aba8b880122ba681f88c85018b7355",
+        "encoded": "W1sicmVnaXN0ZWVsIixbImZydXN0cmF0aW9uIiwicmFpbmRhbmNlIiwicm9sbG91dCIsInNlaXNtaWN0b3NzIl0sImxlZnRvdmVycyIsIm1peGVkX3N3ZWVwZXIiXSxbImNoYXJpemFyZCIsWyJicmlja2JyZWFrIiwiY3V0IiwibWVnYXB1bmNoIiwib3ZlcmhlYXQiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbInJhaWtvdSIsWyJib2R5c2xhbSIsInJvYXIiLCJzd2lmdCIsInRodW5kZXIiXSwia2luZ3Nyb2NrIiwibWl4ZWRfc3dlZXBlciJdLFsicmVnaWNlIixbImRvdWJsZWVkZ2UiLCJpY2ViZWFtIiwicHN5Y2h1cCIsInRodW5kZXIiXSwic2FsYWNiZXJyeSIsInBoeXNpY2FsX3RhbmsiXSxbImdlbmdhciIsWyJicmlja2JyZWFrIiwibGljayIsInNsdWRnZWJvbWIiLCJ0aHVuZGVyYm9sdCJdLCJzb2Z0c2FuZCIsImJ1bGt5X3BoeXNpY2FsIl0sWyJtaWxvdGljIixbImxpZ2h0c2NyZWVuIiwicHJvdGVjdCIsInJldHVybiIsInN1cmYiXSwic2lsdmVycG93ZGVyIiwic3BlY2lhbF90YW5rIl1d"
+      },
+      "fitness": 0.6428571428571429,
+      "win_rate": 0.6428571428571429,
+      "opponent_hashes": [
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+        "ed598098a793e65496899089d67ff6c08e07b8c4",
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+        "f84db6a252a5a8d922f880fe5209628bffc95e36",
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+        "49a618a201bcb7946af5b90b2a9c28be71454f57",
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+        "e8544401acec0640dd352a87b175eb69f1fd62de",
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9"
+      ],
+      "wins_vs": {
+        "1b5ac0b8ef59a28c89e92e1cd358f37449554413": 1,
+        "ed598098a793e65496899089d67ff6c08e07b8c4": 3,
+        "3d6755eef130ae5cb8b5e06a8b269093470864e0": 1,
+        "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe": 0,
+        "151b86caa2f0e95a96bfc8d24a28718b221d2874": 2,
+        "bc0477ec37a4f0dbb119b2bc9077750d364e34b3": 0,
+        "f84db6a252a5a8d922f880fe5209628bffc95e36": 3,
+        "aeaf66603e49aa1ca0563e02209c52870d7a55d3": 3,
+        "49a618a201bcb7946af5b90b2a9c28be71454f57": 3,
+        "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9": 3,
+        "1e6425502eab0adcdd3c5dde1e1802cfa71d715b": 1,
+        "e8544401acec0640dd352a87b175eb69f1fd62de": 3,
+        "8004b9641c3e1e0e87c5f3232716be3a4916edfd": 3,
+        "9ac536412e15e9f0c98f7aae330ab69b295c18b9": 1
+      }
+    }
+  ],
+  "sparse_winrate_matrix": [
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      1,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      2,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      1,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      2,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      1,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      2,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      2,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      2,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      2,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      1,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      0,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      1,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      0,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      0,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      1,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      2,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      2,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      1,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      2,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      1,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      1,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      0,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      2,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      1,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      1,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      2,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      2,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      2,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      2,
+      3
+    ],
+    [
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      1,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      3,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      0,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      0,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      2,
+      3
+    ],
+    [
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      0,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      1,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      1,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      0,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      0,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      1,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      1,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      0,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      1,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      0,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      2,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      0,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      2,
+      3
+    ],
+    [
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      2,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "12217c7990ec10b275a09110c91de59a67f8a210",
+      2,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      1,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      1,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      2,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      2,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      1,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      2,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      3,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      2,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      0,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      1,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      1,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      1,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      0,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      0,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      1,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      2,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      1,
+      3
+    ],
+    [
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      0,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      0,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "01318f4f4294355d908ad5355616b7430ea4404a",
+      1,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      0,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "a2a3d3334d14a6415ef623a39b50204b6c8bd66a",
+      1,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "ae12d20479de47b4f6f6853acd84ba60eb867902",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "3f22734fcc88cb61fe93c64a435ab143dc61f302",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      1,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      2,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "1b5ac0b8ef59a28c89e92e1cd358f37449554413",
+      1,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "ed598098a793e65496899089d67ff6c08e07b8c4",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "3d6755eef130ae5cb8b5e06a8b269093470864e0",
+      1,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "dccffc5eeaea0257a5cb20bf2b599a815c00b8fe",
+      0,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "151b86caa2f0e95a96bfc8d24a28718b221d2874",
+      2,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "bc0477ec37a4f0dbb119b2bc9077750d364e34b3",
+      0,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "f84db6a252a5a8d922f880fe5209628bffc95e36",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "aeaf66603e49aa1ca0563e02209c52870d7a55d3",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "49a618a201bcb7946af5b90b2a9c28be71454f57",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "6a3da7de8de6a103ded6a1713dab7b19e8bc4dc9",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "1e6425502eab0adcdd3c5dde1e1802cfa71d715b",
+      1,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "e8544401acec0640dd352a87b175eb69f1fd62de",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "8004b9641c3e1e0e87c5f3232716be3a4916edfd",
+      3,
+      3
+    ],
+    [
+      "c9653130d4aba8b880122ba681f88c85018b7355",
+      "9ac536412e15e9f0c98f7aae330ab69b295c18b9",
+      1,
+      3
+    ]
+  ]
+}

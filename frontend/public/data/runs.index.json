@@ -1,0 +1,17 @@
+{
+  "runs_index_schema_version": "1.0",
+  "generated_at": "2026-05-26T06:44:27.861884+00:00",
+  "runs": [
+    {
+      "run_id": "20260525T1221Z-72dc0a20",
+      "label": "20260525T1221Z-72dc0a20 · 4岛 × 30代",
+      "finished": true,
+      "started_at": "2026-05-25T12:21:27.680737+00:00",
+      "finished_at": "2026-05-26T00:43:47.106615+00:00",
+      "island_count": 4,
+      "n_generations": 30,
+      "has_analysis": true,
+      "has_replays": true
+    }
+  ]
+}

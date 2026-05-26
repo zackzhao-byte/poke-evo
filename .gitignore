@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+vendor/
+/runs/
+/logs/
+*.nosync
+.DS_Store
+*.egg-info/
+build/
+dist/
+scripts/_gen3_raw*.json
+.superpowers/
+
+# Step 8 frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+frontend/*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+frontend/vitest.config.js
+frontend/vitest.config.d.ts
+# 不忽略 frontend/public/data/(里面是 export 产物,但 .gitkeep 占位)
+# 但 frontend/public/data/runs/ 里只保留 v4 reference run 作为 demo 数据
+frontend/public/data/runs/*
+!frontend/public/data/runs/20260525T1221Z-72dc0a20
+!frontend/public/data/runs/20260525T1221Z-72dc0a20/**
+
+# 内部 docs(设计文档/findings/superpowers 工作流产物/旧截图)不上传 GitHub
+# 本地保留;README 头图 + 4 视图截图通过 assets/ 引用
+docs/

@@ -1,0 +1,304 @@
+>battle-gen3ou-34654
+|init|battle
+|title|pokeevo-a-5ee17382 vs. pokeevo-b-5ee17382
+|j|☆pokeevo-a-5ee17382
+|j|☆pokeevo-b-5ee17382
+|gametype|singles
+|player|p1|pokeevo-a-5ee17382|170|
+|player|p2|pokeevo-b-5ee17382|2|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Metagross|Metagross|364/364
+|switch|p2a: Registeel|Registeel|100/100
+|turn|1
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|341/364
+|move|p1a: Metagross|Take Down|p2a: Registeel|[miss]
+|-miss|p1a: Metagross|p2a: Registeel
+|
+|upkeep
+|turn|2
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|320/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|88/100
+|-damage|p1a: Metagross|311/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|3
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|289/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|77/100
+|-damage|p1a: Metagross|281/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|4
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|259/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|64/100
+|-damage|p1a: Metagross|250/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|5
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|229/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|53/100
+|-damage|p1a: Metagross|221/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|6
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|200/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|41/100
+|-damage|p1a: Metagross|191/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|170/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|29/100
+|-damage|p1a: Metagross|161/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|8
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-crit|p1a: Metagross
+|-damage|p1a: Metagross|118/364
+|move|p1a: Metagross|Take Down|p2a: Registeel|[miss]
+|-miss|p1a: Metagross|p2a: Registeel
+|
+|upkeep
+|turn|9
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|98/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|17/100
+|-damage|p1a: Metagross|90/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|10
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|70/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|6/100
+|-damage|p1a: Metagross|62/364|[from] Recoil|[of] p2a: Registeel
+|
+|upkeep
+|turn|11
+|
+|move|p2a: Registeel|Strength|p1a: Metagross
+|-resisted|p1a: Metagross
+|-damage|p1a: Metagross|42/364
+|move|p1a: Metagross|Take Down|p2a: Registeel
+|-resisted|p2a: Registeel
+|-damage|p2a: Registeel|0 fnt
+|-damage|p1a: Metagross|38/364|[from] Recoil|[of] p2a: Registeel
+|faint|p2a: Registeel
+|
+|switch|p2a: Flygon|Flygon, F|100/100
+|
+|upkeep
+|turn|12
+|
+|move|p2a: Flygon|Fire Punch|p1a: Metagross
+|-supereffective|p1a: Metagross
+|-damage|p1a: Metagross|0 fnt
+|faint|p1a: Metagross
+|
+|switch|p1a: Regice|Regice|364/364
+|
+|upkeep
+|turn|13
+|
+|switch|p2a: Charizard|Charizard, F|100/100
+|move|p1a: Regice|Ice Beam|p2a: Charizard
+|-damage|p2a: Charizard|65/100
+|
+|upkeep
+|turn|14
+|
+|move|p2a: Charizard|Overheat|p1a: Regice
+|-supereffective|p1a: Regice
+|-damage|p1a: Regice|151/364
+|-unboost|p2a: Charizard|spa|2
+|move|p1a: Regice|Thunder|p2a: Charizard
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|2/100
+|
+|-enditem|p2a: Charizard|Salac Berry|[eat]
+|-boost|p2a: Charizard|spe|1|[from] item: Salac Berry
+|upkeep
+|turn|15
+|
+|move|p2a: Charizard|Overheat|p1a: Regice|[miss]
+|-miss|p2a: Charizard|p1a: Regice
+|move|p1a: Regice|Thunder|p2a: Charizard|[miss]
+|-miss|p1a: Regice|p2a: Charizard
+|
+|upkeep
+|turn|16
+|
+|move|p2a: Charizard|Overheat|p1a: Regice
+|-supereffective|p1a: Regice
+|-damage|p1a: Regice|4/364
+|-unboost|p2a: Charizard|spa|2
+|move|p1a: Regice|Thunder|p2a: Charizard
+|-supereffective|p2a: Charizard
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|
+|switch|p2a: Gengar|Gengar, F|100/100
+|
+|-enditem|p1a: Regice|Salac Berry|[eat]
+|-boost|p1a: Regice|spe|1|[from] item: Salac Berry
+|upkeep
+|turn|17
+|
+|move|p2a: Gengar|Sludge Bomb|p1a: Regice
+|-damage|p1a: Regice|0 fnt
+|faint|p1a: Regice
+|
+|switch|p1a: Raikou|Raikou|322/322
+|-ability|p1a: Raikou|Pressure|[silent]
+|
+|upkeep
+|turn|18
+|
+|move|p1a: Raikou|Thunder|p2a: Gengar
+|-damage|p2a: Gengar|33/100
+|-status|p2a: Gengar|par
+|move|p2a: Gengar|Sludge Bomb|p1a: Raikou
+|-damage|p1a: Raikou|230/322
+|-status|p1a: Raikou|psn
+|
+|-damage|p1a: Raikou|190/322 psn|[from] psn
+|upkeep
+|turn|19
+|
+|move|p1a: Raikou|Thunder|p2a: Gengar
+|-damage|p2a: Gengar|0 fnt
+|faint|p2a: Gengar
+|
+|switch|p2a: Flygon|Flygon, F|100/100
+|
+|-damage|p1a: Raikou|150/322 psn|[from] psn
+|upkeep
+|turn|20
+|
+|move|p1a: Raikou|Body Slam|p2a: Flygon
+|-damage|p2a: Flygon|77/100
+|-status|p2a: Flygon|par
+|move|p2a: Flygon|Strength|p1a: Raikou
+|-damage|p1a: Raikou|55/322 psn
+|
+|-damage|p1a: Raikou|15/322 psn|[from] psn
+|upkeep
+|turn|21
+|
+|move|p1a: Raikou|Body Slam|p2a: Flygon
+|-damage|p2a: Flygon|50/100 par
+|move|p2a: Flygon|Strength|p1a: Raikou
+|-crit|p1a: Raikou
+|-damage|p1a: Raikou|0 fnt
+|faint|p1a: Raikou
+|
+|switch|p1a: Moltres|Moltres|322/322
+|-ability|p1a: Moltres|Pressure|[silent]
+|
+|upkeep
+|turn|22
+|
+|move|p1a: Moltres|Aerial Ace|p2a: Flygon
+|-damage|p2a: Flygon|21/100 par
+|move|p2a: Flygon|Strength|p1a: Moltres
+|-damage|p1a: Moltres|244/322
+|
+|upkeep
+|turn|23
+|
+|move|p1a: Moltres|Aerial Ace|p2a: Flygon
+|-damage|p2a: Flygon|0 fnt
+|faint|p2a: Flygon
+|
+|switch|p2a: Regice|Regice|100/100
+|
+|upkeep
+|turn|24
+|
+|move|p1a: Moltres|Flamethrower|p2a: Regice
+|-supereffective|p2a: Regice
+|-crit|p2a: Regice
+|-damage|p2a: Regice|13/100
+|move|p2a: Regice|Thunder|p1a: Moltres|[miss]
+|-miss|p2a: Regice|p1a: Moltres
+|
+|-enditem|p2a: Regice|Salac Berry|[eat]
+|-boost|p2a: Regice|spe|1|[from] item: Salac Berry
+|upkeep
+|turn|25
+|
+|move|p1a: Moltres|Flamethrower|p2a: Regice
+|-supereffective|p2a: Regice
+|-damage|p2a: Regice|0 fnt
+|faint|p2a: Regice
+|
+|switch|p2a: Breloom|Breloom, M|100/100
+|
+|upkeep
+|turn|26
+|
+|move|p1a: Moltres|Flamethrower|p2a: Breloom
+|-supereffective|p2a: Breloom
+|-damage|p2a: Breloom|0 fnt
+|faint|p2a: Breloom
+|
+|win|pokeevo-a-5ee17382

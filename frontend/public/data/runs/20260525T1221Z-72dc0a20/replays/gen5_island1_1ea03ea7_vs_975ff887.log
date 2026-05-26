@@ -1,0 +1,311 @@
+>battle-gen3ou-26859
+|init|battle
+|title|pokeevo-a-a609305c vs. pokeevo-b-a609305c
+|j|☆pokeevo-a-a609305c
+|j|☆pokeevo-b-a609305c
+|gametype|singles
+|player|p1|pokeevo-a-a609305c|101|
+|player|p2|pokeevo-b-a609305c|266|
+|gen|3
+|tier|[Gen 3] OU
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Beat Up Nicknames Mod: Beat Up will not reveal any party members
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Switch Priority Clause Mod: Faster Pokémon switch first
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|One Boost Passer Clause: Limit one Baton Passer that has a way to boost its stats
+|rule|Freeze Clause Mod: Limit one foe frozen
+|rule|Baton Pass Stat Clause: No Baton Passer may have a way to boost its Speed
+|
+|teamsize|p1|6
+|teamsize|p2|6
+|start
+|switch|p1a: Regice|Regice|302/302
+|switch|p2a: Regice|Regice|100/100
+|turn|1
+|
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|245/302
+|move|p1a: Regice|Thunder|p2a: Regice
+|-damage|p2a: Regice|81/100
+|-status|p2a: Regice|par
+|-heal|p1a: Regice|252/302|[from] item: Shell Bell|[of] p2a: Regice
+|
+|upkeep
+|turn|2
+|
+|move|p1a: Regice|Thunder|p2a: Regice
+|-damage|p2a: Regice|62/100 par
+|-heal|p1a: Regice|259/302|[from] item: Shell Bell|[of] p2a: Regice
+|move|p2a: Regice|Thunder|p1a: Regice|[miss]
+|-miss|p2a: Regice|p1a: Regice
+|
+|upkeep
+|turn|3
+|
+|move|p1a: Regice|Thunder|p2a: Regice|[miss]
+|-miss|p1a: Regice|p2a: Regice
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|200/302
+|
+|upkeep
+|turn|4
+|
+|move|p1a: Regice|Thunder|p2a: Regice
+|-crit|p2a: Regice
+|-damage|p2a: Regice|26/100 par
+|-heal|p1a: Regice|213/302|[from] item: Shell Bell|[of] p2a: Regice
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|155/302
+|
+|upkeep
+|turn|5
+|
+|move|p1a: Regice|Thunder|p2a: Regice|[miss]
+|-miss|p1a: Regice|p2a: Regice
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|97/302
+|
+|upkeep
+|turn|6
+|
+|move|p1a: Regice|Thunder|p2a: Regice
+|-damage|p2a: Regice|6/100 par
+|-heal|p1a: Regice|104/302|[from] item: Shell Bell|[of] p2a: Regice
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|40/302
+|-status|p1a: Regice|par
+|
+|upkeep
+|turn|7
+|
+|move|p2a: Regice|Thunder|p1a: Regice
+|-damage|p1a: Regice|0 fnt
+|faint|p1a: Regice
+|
+|switch|p1a: Magneton|Magneton|242/242
+|
+|upkeep
+|turn|8
+|
+|move|p1a: Magneton|Hyper Beam|p2a: Regice|[miss]
+|-miss|p1a: Magneton|p2a: Regice
+|move|p2a: Regice|Ice Punch|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|170/242
+|
+|upkeep
+|turn|9
+|
+|move|p1a: Magneton|Hyper Beam|p2a: Regice
+|-damage|p2a: Regice|0 fnt
+|-mustrecharge|p1a: Magneton
+|faint|p2a: Regice
+|
+|switch|p2a: Claydol|Claydol|100/100
+|
+|upkeep
+|turn|10
+|
+|move|p2a: Claydol|Hidden Power|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|140/242
+|cant|p1a: Magneton|recharge
+|
+|upkeep
+|turn|11
+|
+|switch|p1a: Forretress|Forretress, M|354/354
+|move|p2a: Claydol|Hidden Power|p1a: Forretress
+|-resisted|p1a: Forretress
+|-damage|p1a: Forretress|314/354
+|
+|upkeep
+|turn|12
+|
+|move|p2a: Claydol|Hidden Power|p1a: Forretress
+|-resisted|p1a: Forretress
+|-damage|p1a: Forretress|274/354
+|move|p1a: Forretress|Pin Missile|p2a: Claydol
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|86/100
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|71/100
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|56/100
+|-hitcount|p2a: Claydol|3
+|
+|upkeep
+|turn|13
+|
+|move|p2a: Claydol|Hidden Power|p1a: Forretress
+|-resisted|p1a: Forretress
+|-damage|p1a: Forretress|233/354
+|move|p1a: Forretress|Pin Missile|p2a: Claydol
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|42/100
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|28/100
+|-hitcount|p2a: Claydol|2
+|
+|upkeep
+|turn|14
+|
+|move|p2a: Claydol|Hidden Power|p1a: Forretress
+|-resisted|p1a: Forretress
+|-damage|p1a: Forretress|194/354
+|move|p1a: Forretress|Pin Missile|p2a: Claydol
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|13/100
+|-supereffective|p2a: Claydol
+|-damage|p2a: Claydol|0 fnt
+|-hitcount|p2a: Claydol|2
+|faint|p2a: Claydol
+|
+|switch|p2a: Magneton|Magneton|100/100
+|
+|upkeep
+|turn|15
+|
+|move|p2a: Magneton|Thunder|p1a: Forretress
+|-damage|p1a: Forretress|0 fnt
+|faint|p1a: Forretress
+|
+|switch|p1a: Heracross|Heracross, F|302/302
+|
+|upkeep
+|turn|16
+|
+|move|p1a: Heracross|Strength|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|77/100
+|move|p2a: Magneton|Thunder|p1a: Heracross
+|-damage|p1a: Heracross|104/302
+|
+|-heal|p1a: Heracross|122/302|[from] item: Leftovers
+|upkeep
+|turn|17
+|
+|move|p1a: Heracross|Strength|p2a: Magneton
+|-resisted|p2a: Magneton
+|-crit|p2a: Magneton
+|-damage|p2a: Magneton|35/100
+|move|p2a: Magneton|Thunder|p1a: Heracross|[miss]
+|-miss|p2a: Magneton|p1a: Heracross
+|
+|-heal|p1a: Heracross|140/302|[from] item: Leftovers
+|upkeep
+|turn|18
+|
+|move|p1a: Heracross|Strength|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|12/100
+|move|p2a: Magneton|Thunder|p1a: Heracross
+|-damage|p1a: Heracross|0 fnt
+|faint|p1a: Heracross
+|
+|switch|p1a: Magneton|Magneton|140/242
+|
+|upkeep
+|turn|19
+|
+|move|p2a: Magneton|Thunder|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|6/242
+|move|p1a: Magneton|Thunder|p2a: Magneton
+|-resisted|p2a: Magneton
+|-damage|p2a: Magneton|0 fnt
+|faint|p2a: Magneton
+|
+|switch|p2a: Heracross|Heracross, F|100/100
+|
+|upkeep
+|turn|20
+|
+|move|p2a: Heracross|Strength|p1a: Magneton
+|-resisted|p1a: Magneton
+|-damage|p1a: Magneton|0 fnt
+|faint|p1a: Magneton
+|
+|switch|p1a: Salamence|Salamence, M|394/394
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Heracross|atk|1
+|
+|upkeep
+|turn|21
+|
+|switch|p2a: Gengar|Gengar, F|100/100
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|
+|upkeep
+|turn|22
+|
+|move|p2a: Gengar|Sludge Bomb|p1a: Salamence|[miss]
+|-miss|p2a: Gengar|p1a: Salamence
+|move|p1a: Salamence|Fly|p2a: Gengar|[from] lockedmove
+|-damage|p2a: Gengar|31/100
+|
+|upkeep
+|turn|23
+|
+|move|p2a: Gengar|Sludge Bomb|p1a: Salamence
+|-damage|p1a: Salamence|323/394
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|
+|upkeep
+|turn|24
+|
+|move|p2a: Gengar|Sludge Bomb|p1a: Salamence|[miss]
+|-miss|p2a: Gengar|p1a: Salamence
+|move|p1a: Salamence|Fly|p2a: Gengar|[from] lockedmove
+|-damage|p2a: Gengar|0 fnt
+|faint|p2a: Gengar
+|
+|switch|p2a: Forretress|Forretress, F|100/100
+|
+|upkeep
+|turn|25
+|
+|move|p1a: Salamence|Ember|p2a: Forretress
+|-supereffective|p2a: Forretress
+|-damage|p2a: Forretress|48/100
+|move|p2a: Forretress|Secret Power|p1a: Salamence
+|-crit|p1a: Salamence
+|-damage|p1a: Salamence|193/394
+|
+|upkeep
+|turn|26
+|
+|move|p1a: Salamence|Ember|p2a: Forretress
+|-supereffective|p2a: Forretress
+|-damage|p2a: Forretress|0 fnt
+|faint|p2a: Forretress
+|
+|switch|p2a: Heracross|Heracross, F|100/100
+|
+|upkeep
+|turn|27
+|
+|move|p2a: Heracross|Strength|p1a: Salamence
+|-damage|p1a: Salamence|106/394
+|move|p1a: Salamence|Fly||[still]
+|-prepare|p1a: Salamence|Fly
+|
+|upkeep
+|turn|28
+|
+|move|p2a: Heracross|Strength|p1a: Salamence|[miss]
+|-miss|p2a: Heracross|p1a: Salamence
+|move|p1a: Salamence|Fly|p2a: Heracross|[from] lockedmove
+|-supereffective|p2a: Heracross
+|-damage|p2a: Heracross|0 fnt
+|faint|p2a: Heracross
+|
+|win|pokeevo-a-a609305c
+|deinit
